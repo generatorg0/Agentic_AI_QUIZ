@@ -1,0 +1,132 @@
+{
+  "metadata": {
+    "evaluation_date": "2025-11-16T10:13:51.772915",
+    "class": "7Aug",
+    "total_evaluated": 5,
+    "approach": "Vector RAG with Chroma",
+    "model": "gemini-2.5-flash",
+    "embeddings_model": "all-MiniLM-L6-v2"
+  },
+  "results": [
+    {
+      "relevance_score": 7,
+      "accuracy_score": 4,
+      "completeness_score": 5,
+      "clarity_score": 9,
+      "conciseness_score": 10,
+      "final_score": 7.0,
+      "strengths": [
+        "Correctly identified 'neural networks' as a main topic.",
+        "Correctly identified 'discriminative models', which aligns with the sentiment analysis example in the transcript.",
+        "Extremely concise, using only 10 words, well within the limit."
+      ],
+      "weaknesses": [
+        "Missed central concepts such as 'transfer learning' and 'word embeddings' (e.g., word2vec) that were explicitly discussed.",
+        "Included an inaccurate or misheard term ('paradiagrams') which is not relevant to the transcript content.",
+        "Mentioned 'generative models' which, while a part of AI, was not the direct focus of the provided context, which leaned towards discriminative tasks."
+      ],
+      "feedback": "This summary is commendably concise and efficiently captures 'neural networks' and 'discriminative models' (implied by the sentiment analysis example), which are indeed relevant class topics. This is a good start given the time constraint. However, for future summaries, try to focus on the most specific technical terms and methodologies discussed. The transcript heavily emphasized 'transfer learning' and 'word embeddings' as key concepts for feeding input into neural networks, which were missed. Additionally, the term 'paradiagrams' appears to be a misunderstanding and should be clarified. Given only 5 minutes and a 90+ minute class, identifying any accurate concepts is a solid effort.",
+      "student_name": "Deepthi",
+      "class": "7Aug",
+      "summary_preview": "Learned about neural networks in AI generative models, paradiagrams, discriminative models...",
+      "retrieved_chunks": 3,
+      "id": "7Aug_Summary_1"
+    },
+    {
+      "relevance_score": 1,
+      "accuracy_score": 5,
+      "completeness_score": 0,
+      "clarity_score": 10,
+      "conciseness_score": 1,
+      "final_score": 3.4,
+      "strengths": [
+        "The summary is perfectly clear and easy to understand as a single word.",
+        "It contains no factual errors, as it makes no specific claims about the content.",
+        "It expresses a positive subjective evaluation of the class."
+      ],
+      "weaknesses": [
+        "It does not summarize any of the class content, topics, or key concepts.",
+        "It fails to address the core task of conveying information from the class transcript.",
+        "It is extremely brief, making virtually no use of the allocated word limit to capture key ideas."
+      ],
+      "feedback": "The summary 'Insightful' is a clear and positive comment, but it doesn't actually summarize the class content. The primary goal of a summary, even with tight time and word limits, is to condense and present key information from the original source. For future summaries, try to extract and mention 1-2 specific concepts or main ideas discussed in the lecture (e.g., 'contextual embeddings,' 'transformers,' or 'self-attention'). This would demonstrate your grasp of the core material rather than just providing an overall impression. Even with only 5 minutes, aiming to capture a couple of keywords would significantly improve the summary's effectiveness.",
+      "student_name": "Bongu Ashish",
+      "class": "7Aug",
+      "summary_preview": "Insightful...",
+      "retrieved_chunks": 3,
+      "id": "7Aug_Summary_2"
+    },
+    {
+      "relevance_score": 8,
+      "accuracy_score": 9,
+      "completeness_score": 8,
+      "clarity_score": 9,
+      "conciseness_score": 9,
+      "final_score": 8.6,
+      "strengths": [
+        "The summary is exceptionally clear, well-structured, and easy to read.",
+        "It efficiently uses the 100-word limit (98 words) to cover multiple distinct concepts.",
+        "It accurately defines the general machine learning concepts mentioned (e.g., discriminative vs. generative models).",
+        "It successfully captured 'neural networks' and the distinction between 'supervised' and 'unsupervised' learning, which are directly relevant to or implied by the provided transcript snippet."
+      ],
+      "weaknesses": [
+        "The summary introduces several specific topics (e.g., Med AgentX, PIA diagrams, AI in healthcare context) that are not present in the *provided transcript snippet*. While these were likely covered in the full 90-minute class, it makes direct verification against the *provided context* challenging. This doesn't detract from the student's effort but highlights the difficulty of evaluating with such limited source material."
+      ],
+      "feedback": "You did a fantastic job of condensing a lot of information into a very tight word limit (98 words!) and within only 5 minutes. Your summary is exceptionally clear, well-structured, and easy to read. You accurately defined concepts like discriminative and generative models, and you correctly identified 'neural networks' and the distinction between 'supervised' and 'unsupervised' learning, which were key themes from the class. For future summaries, while covering a broad range of topics is good, try to emphasize the concepts that were most heavily focused on or introduced first. This summary demonstrates an excellent ability to synthesize information under pressure.",
+      "student_name": "Mudavath Srinivas Naik",
+      "class": "7Aug",
+      "summary_preview": "In today\u2019s class, I learned about the Med AgentX, a multi-agent medical diagnosis system. I also lea...",
+      "retrieved_chunks": 3,
+      "id": "7Aug_Summary_3"
+    },
+    {
+      "relevance_score": 8,
+      "accuracy_score": 9,
+      "completeness_score": 8,
+      "clarity_score": 10,
+      "conciseness_score": 10,
+      "final_score": 9.0,
+      "strengths": [
+        "Clearly mentions Word2Vec and its primary function (capturing word meanings through vector representations/embeddings), which is a central topic.",
+        "Demonstrates excellent adherence to the 100-word limit, making efficient use of space.",
+        "The writing is highly clear, coherent, and easy to understand, with no grammatical or structural issues.",
+        "Successfully connects specific concepts to broader AI applications like language interpretation and generation."
+      ],
+      "weaknesses": [
+        "The term 'Generative AI' is used, which, while related to 'next word prediction' mentioned in the transcript, isn't explicitly present in the provided context. While plausible for a 90-minute class, it's not directly supported by the snippet.",
+        "The summary does not explicitly mention 'transfer learning,' which was presented as a significant application of Word2Vec embeddings in the provided transcript context.",
+        "A portion of the word count is dedicated to subjective feedback about the class experience ('instructor explained each concept clearly', 'valuable learning experience') rather than solely content-specific details, which can be critical under a strict word limit."
+      ],
+      "feedback": "This is a very strong summary, especially considering the extreme constraints of 5 minutes and 100 words for a 90-minute class. You successfully identified and articulated core concepts like Word2Vec and its role in creating word embeddings, which is commendable. Your writing is exceptionally clear and concise, hitting the word limit perfectly. For future summaries, to maximize content density, consider slightly reducing general evaluative statements about the class experience (e.g., 'instructor explained clearly', 'valuable learning experience') to make room for another key technical detail if possible. For instance, explicitly mentioning 'transfer learning' or the specific purpose of 'next word prediction' would have further enhanced the content depth. Overall, this is an excellent effort and demonstrates a clear understanding of the class material within the given limitations.",
+      "student_name": "Aman Chaurasia",
+      "class": "7Aug",
+      "summary_preview": "In this class, I learned the basics to advanced concepts of Word2Vec, including how it captures word...",
+      "retrieved_chunks": 3,
+      "id": "7Aug_Summary_4"
+    },
+    {
+      "relevance_score": 9,
+      "accuracy_score": 9,
+      "completeness_score": 8,
+      "clarity_score": 8,
+      "conciseness_score": 9,
+      "final_score": 8.6,
+      "strengths": [
+        "Successfully identifies 'language models' and 'word embeddings' as key topics, which are central to the provided transcript context.",
+        "Includes relevant technical details such as one-hot encoding, loss function, and output vocabulary size, demonstrating a broader understanding of the underlying mechanisms.",
+        "The summary is concise and well within the 100-word limit, making efficient use of space.",
+        "Raises a valid, albeit advanced, point about challenges for word embeddings in generative models, indicating critical thinking."
+      ],
+      "weaknesses": [
+        "Contains a minor grammatical error ('feeded' instead of 'fed').",
+        "While generally accurate, the phrase 'average meaning of the corpus' is a slight simplification of how complex meaning is captured in embeddings."
+      ],
+      "feedback": "This is a very strong summary given the 5-minute time constraint and the extensive class content! You effectively captured the core concepts of language models and, crucially, their output in the form of word embeddings, which was a main focus of the provided transcript. Your inclusion of technical details like one-hot encoding, loss functions, and output size shows a good grasp of the foundational elements. The observation about challenges in generative models is a thoughtful addition. For future summaries, a minor review for grammatical precision (e.g., 'fed' instead of 'feeded') would polish it further. Overall, an excellent effort under pressure!",
+      "student_name": "Krishu Patel",
+      "class": "7Aug",
+      "summary_preview": "overview of the language model. Input as the one hot encoding feeded to the language models and the ...",
+      "retrieved_chunks": 3,
+      "id": "7Aug_Summary_5"
+    }
+  ]
+}

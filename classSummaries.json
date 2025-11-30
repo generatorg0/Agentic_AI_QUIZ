@@ -1,0 +1,1437 @@
+[
+  {
+    "id": "7Aug_Summary_1",
+    "date": "2025-08-07",
+    "student_name": "Deepthi",
+    "roll_number": "Cs22b1027",
+    "summary": "Learned about neural networks in AI generative models, paradiagrams, discriminative models"
+  },
+  {
+    "id": "7Aug_Summary_2",
+    "date": "2025-08-07",
+    "student_name": "Bongu Ashish",
+    "roll_number": "23bds014",
+    "summary": "Insightful"
+  },
+  {
+    "id": "7Aug_Summary_3",
+    "date": "2025-08-07",
+    "student_name": "Mudavath Srinivas Naik",
+    "roll_number": "Cs22b1036",
+    "summary": "In today\u2019s class, I learned about the Med AgentX, a multi-agent medical diagnosis system. I also learned about machine learning, including PIA diagrams and the difference between supervised and unsupervised learning. The teacher explained discriminative models, which focus on classification, and generative models, which can create new data. Lastly, we discussed neural networks and how they are used in AI systems. The session gave us a basic understanding of how AI can be used in healthcare and how different machine learning methods work together in these systems"
+  },
+  {
+    "id": "7Aug_Summary_4",
+    "date": "2025-08-07",
+    "student_name": "Aman Chaurasia",
+    "roll_number": "CS22B1007",
+    "summary": "In this class, I learned the basics to advanced concepts of Word2Vec, including how it captures word meanings through vector representations. We also explored the fundamentals of Generative AI and its role in creating human-like content.The instructor explained each concept clearly with relevant examples, making complex ideas easy to understand. This class gave me a solid foundation in how AI models interpret and generate language, and it helped me understand the practical applications of these techniques in real-world scenarios. It was a valuable learning experience."
+  },
+  {
+    "id": "7Aug_Summary_5",
+    "date": "2025-08-07",
+    "student_name": "Krishu Patel",
+    "roll_number": "cs22b1032",
+    "summary": "overview of the language model. Input as the one hot encoding feeded to the language models and the calculation of loss function based on the output and the label. Predicted output will be of the vocabulary size. and the word embedding has the average meaning of the corpus which is a challenge for us in the generative models."
+  },
+  {
+    "id": "7Aug_Summary_6",
+    "date": "2025-08-07",
+    "student_name": "Mohammed Arsalan ",
+    "roll_number": "22BDS053",
+    "summary": "We learnt One hot encoding, embedded encoding, Cross entropy Loss"
+  },
+  {
+    "id": "7Aug_Summary_7",
+    "date": "2025-08-07",
+    "student_name": "Mohammed Nabeel Ahsan",
+    "roll_number": "22bec026",
+    "summary": "I learnt about one hot encoding , cross entropy loss function and different embeddings and attention model"
+  },
+  {
+    "id": "7Aug_Summary_8",
+    "date": "2025-08-07",
+    "student_name": "MODINE Karthik",
+    "roll_number": "Cs22b1035",
+    "summary": "In today\u2019s class, we learned some important topics from the Agentic AI course. We were introduced to MedAgentX, which is a system where many agents work together to help in medical diagnosis. We also looked at machine learning and how it works using PIA diagrams. We learned the difference between supervised and unsupervised learning. The teacher also explained discriminative models, which tell what something is, and generative models, which create new data. Lastly, we learned about neural networks and their role in AI. This class gave us a better idea of AI in healthcare."
+  },
+  {
+    "id": "7Aug_Summary_9",
+    "date": "2025-08-07",
+    "student_name": "Chidvilasini Sridharala ",
+    "roll_number": "CS22B1056",
+    "summary": "It started with the discussion of the basic LLM, architectures and how neurons weights and probabilities are calculated and how the next word is predicted, to form a sentence then one hot vector encoding is taught and how embeddings are sent to the model for the output , after that we have learnt average semantic calculations of the words with the example of apple in both taste and technology"
+  },
+  {
+    "id": "7Aug_Summary_10",
+    "date": "2025-08-07",
+    "student_name": "M Jagadeeswar Reddy",
+    "roll_number": "23bds033",
+    "summary": "In today class we have learnt about the large language models which work the present probability depends on the previous ones also. And we have also learnt about the large language models as generative model in that we have written the words as the one  hot vector which is the sparse vector using the sparse binary vector  and we have used the cross entropy loss formula and we have convert to it into the embeddings vectors. we have also have got the limitation of the embeggind vectors has the average meaning not the dynamic which is the static in nature ."
+  },
+  {
+    "id": "7Aug_Summary_11",
+    "date": "2025-08-07",
+    "student_name": "Jyoti Gadad",
+    "roll_number": "24PHDCS08",
+    "summary": "A one-hot vector is a binary vector which contains only 0s and 1s, of length equal to the number of classes or categories. Simple and clear representation. An LLM is a type of artificial intelligence model trained to understand and generate human-like text using vast amounts of data and machine learning techniques. It\u2019s based on a neural network architecture, especially Transformers, and is designed to process natural language.  Tokenization is Text is broken down into tokens (words or subwords) and converted into numbers that the model can understand."
+  },
+  {
+    "id": "7Aug_Summary_12",
+    "date": "2025-08-07",
+    "student_name": "Prasad K",
+    "roll_number": "24PHDDI07",
+    "summary": "One hot encoding helps in converting indices into equal weightage vectors with different embeddings.Embeddings help in predicting nearest accurate prediction. Word2Vec & Glove are embedding based models but they are static"
+  },
+  {
+    "id": "7Aug_Summary_13",
+    "date": "2025-08-07",
+    "student_name": "Pavan Kumar",
+    "roll_number": "CS22B1042",
+    "summary": "Learnt Language models and chain rule used to predict the next word, tokenization, one hot encoding and feed forward neural networks and why one hot encoding are not good enough . we learnt about word embeddings and how word embedding are generated from the input layer using Neural Network. Word2Vec, Glove embeddings are static . Self attention converts static embedding to contextual embeddings"
+  },
+  {
+    "id": "7Aug_Summary_14",
+    "date": "2025-08-07",
+    "student_name": "Aditya Gupta ",
+    "roll_number": "Cs22b1003 ",
+    "summary": "We explored language models and how they utilize the chain rule for probability. We also studied tokenization, one-hot encoding, and feedforward neural networks. It was discussed why one-hot encoding has limitations, particularly due to its inability to capture semantic relationships between words. This led to the introduction of word embeddings, which are generated through neural networks from the input layer. Unlike one-hot vectors, these embeddings provide dense representations that carry semantic meaning. Additionally, we covered static embedding techniques such as Word2Vec and GloVe, which assign fixed vectors to words regardless of context."
+  },
+  {
+    "id": "7Aug_Summary_15",
+    "date": "2025-08-07",
+    "student_name": "Ritik Kumar Shahi ",
+    "roll_number": "23bcs110",
+    "summary": "The class began with a quick recap on generative and discriminative AI along with LLMs, followed by an introduction to neural networks. key focus was on one-hot vectors\u2014simple, sparse representations where each word is encoded with a single active bit. Easy to implement,though they lack the ability to capture semantic relationships. This limitation led to word embeddings, which offer better representations. We also learned how dataset distribution affects embeddings, explored loss functions, and understood how self-attention transforms static embeddings into dynamic, context-aware ones."
+  },
+  {
+    "id": "7Aug_Summary_16",
+    "date": "2025-08-07",
+    "student_name": "Pratyush Kumar ",
+    "roll_number": "23BCS099",
+    "summary": "i this class we were given a brief summary of discriminative learning, generative learning and the difference between them. we were also introduce to one hot vectors and how it is used it representing words and are used for training of models. In one one hot vectors each index of the vector is reserved for a specific word and when we want to represent a particular word we set the value of the index assigned to the word as 1 and the rest are 0's.this ensures that each word is represented equally. we were also taught about the limitations of one hot vectors such as high dimensionality and no semantic meaning   .we were also also introduced to Word2Vec and how it can be used to represent words. Word2Vec embeddings encode semantic meaning in them and are better than one hot vectors for representing words .the semantic meaning is encoded is a very high dimensional space."
+  },
+  {
+    "id": "7Aug_Summary_17",
+    "date": "2025-08-07",
+    "student_name": "A.M.D.Pradeep",
+    "roll_number": "Cs22b1016 ",
+    "summary": "It's a really great session. We have started from neural networks,LLM's architecture,also discussed about some of the parameters like learning rate , softmax function etc.."
+  },
+  {
+    "id": "7Aug_Summary_18",
+    "date": "2025-08-07",
+    "student_name": "Shaik Sajid ",
+    "roll_number": "CS22B1049 ",
+    "summary": "Nueral Network,Soft Max functions, large language model"
+  },
+  {
+    "id": "7Aug_Summary_19",
+    "date": "2025-08-07",
+    "student_name": "AKSHAY KUMAR ",
+    "roll_number": "Cs22b1028",
+    "summary": "Language Model Architecture:\nIt\u2019s the structure of a neural network that reads text, understands meaning, and predicts or generates the next words.\n\nEmbedding:\nIt changes each word into a list of numbers so the neural network can understand and work with text data."
+  },
+  {
+    "id": "7Aug_Summary_20",
+    "date": "2025-08-07",
+    "student_name": "Debojyoti Roy",
+    "roll_number": "CS22B1023",
+    "summary": "In today's class, I learned about tokenization and one-hot encoding as foundational steps in processing text for LLMs. Tokenization breaks text into units (words, or characters),word embeddings, while one-hot encoding represents them as binary vectors. The LLM architecture includes an input layer, embedding layer (which converts tokens to dense vectors), and feed-forward hidden layers for deep feature transformation. During training, the model learns contextual patterns using large datasets, gradually expanding its internal state space to capture complex language representations. the dimension of each word how it is represented .This enables the model to understand, generate, and reason over text effectively through attention and deep learning mechanisms."
+  },
+  {
+    "id": "7Aug_Summary_21",
+    "date": "2025-08-07",
+    "student_name": "Suhaas S ",
+    "roll_number": "22bds056",
+    "summary": "Learned basics of neural networks and their role in machine learning.\nStudied language models for predicting and generating human language.\nExplored word embeddings:\n1. One-hot vectors\n2. Word2Vec"
+  },
+  {
+    "id": "7Aug_Summary_22",
+    "date": "2025-08-07",
+    "student_name": "Usha naga sri ",
+    "roll_number": "Cs22b1018",
+    "summary": "Learnt explanation of llm, architecture, prediction of words ,semantic meaning"
+  },
+  {
+    "id": "7Aug_Summary_23",
+    "date": "2025-08-07",
+    "student_name": "Swastik R",
+    "roll_number": "CS23B1075",
+    "summary": "The class covered foundational concepts in LLM Overview. It began with one-hot encoding and its role in representing words for models. We then explored how neural networks utilize these encodings, focusing on softmax for prediction tasks. The idea of predicting the next word using one-hot vectors was introduced, leading to the limitations of this approach. To overcome them, we discussed embeddings and vector representations that capture semantic meaning. The session also introduced context understanding in large language models and concepts like Word2Vec, which learn embeddings based on word co-occurrence in different contexts and some concept overview of training and backpropagation."
+  },
+  {
+    "id": "7Aug_Summary_24",
+    "date": "2025-08-07",
+    "student_name": "Kunal Kumar Shae",
+    "roll_number": "CS23B1039",
+    "summary": "I learned about neural networks for language processing. Words get converted from sparse one-hot vectors to dense embeddings. This helps capture word meanings and relationships better than using raw word numbers, how computers understand text by turning words into numbers (tokenization), then using neural networks to predict what word comes next based on probabilities from training data. Intro about self-attention."
+  },
+  {
+    "id": "7Aug_Summary_25",
+    "date": "2025-08-07",
+    "student_name": "Hitik Adwani",
+    "roll_number": "22BDS029",
+    "summary": "Language models try to guess how likely a sentence is by looking at the order of the words. They use a rule from probability called the chain rule to do this. Instead of just predicting one word based on another, they learn the full pattern of how words appear together \u2014 this is called an autoregressive model. Before training, the text is broken into smaller pieces (called tokens), and each word or token is given a number."
+  },
+  {
+    "id": "7Aug_Summary_26",
+    "date": "2025-08-07",
+    "student_name": "Shruthi BS",
+    "roll_number": "24MTREC01",
+    "summary": "Language model does the prediction of next word, given a sequence of words in a sentence. The model does Self supervised learning - learns over a time from the inputs it gets. one hot vector converts the words in a vector format.It is sparse and does not capture semantic similarity.Word2vec & Glove use neural networks for generating embedding.But they capture average meaning ,not the actual meaning of the words across all its usages."
+  },
+  {
+    "id": "7Aug_Summary_27",
+    "date": "2025-08-07",
+    "student_name": "J Ganesh Kumar Reddy",
+    "roll_number": "23BDS024",
+    "summary": "Learning about the language model, how the embedding was going to happen in neural network. How the beural network model is going to differentiate between two similar pairs of word with have different word. The model is going to train on 10000 pairs of labelled pairs then the model is going to understand based on the situation and it going to recongine the word usage. The traunstions and the flow of the neural network architecture. How the process is going to predict the answer based on the input. How the cross entopy efficient for large corus.  Better for the coverage of pattern. The neural network is the basic foundation for development of ai"
+  },
+  {
+    "id": "7Aug_Summary_28",
+    "date": "2025-08-07",
+    "student_name": "Varshith ",
+    "roll_number": 11.0,
+    "summary": "Learning about the language model, how the embedding was going to happen in neural network. How the beural network model is going to differentiate between two similar pairs of word with have different word. The model is going to train on 10000 pairs of labelled pairs then the model is going to understand based on the situation and it going to recongine the word usage. The traunstions and the flow of the neural network architecture. How the process is going to predict the answer based on the input. How the cross entopy efficient for large corus.  Better for the coverage of pattern"
+  },
+  {
+    "id": "7Aug_Summary_29",
+    "date": "2025-08-07",
+    "student_name": "DUDLEWAR ADINATH BALAJIRAO",
+    "roll_number": "23BCS046",
+    "summary": "Neural Language Models predict the next word using previous context. They achieve this by learning Word Embeddings, which are dense vectors that capture a word's semantic meaning. These embeddings are learned by training a neural network on context-target pairs. A key insight is that traditional word embeddings(Word2Vec) are static, representing an average meaning based on the dataset. This can be problematic for words with different meanings depending on the context. Self-attention is introduced to address this limitation by creating dynamic, contextual embeddings that adjust based on the surrounding words in a sentence. The model's training uses the cross-entropy loss function to measure and reduce errors."
+  },
+  {
+    "id": "7Aug_Summary_30",
+    "date": "2025-08-07",
+    "student_name": "Rahul Soni",
+    "roll_number": "23bcs104",
+    "summary": "In this class, we learned about discriminative and generative learning, and the difference between them\u2014discriminative models focus on decision boundaries, while generative models learn the data distribution. We were also introduced to one-hot vectors, where each word is represented by a vector with a single 1 and the rest 0s, giving every word a unique and equal representation. However, one-hot vectors don\u2019t capture word meaning. To overcome this, we learned about Word2Vec, which creates word embeddings that capture semantic relationships in a high-dimensional space, making them more effective for understanding word meaning."
+  },
+  {
+    "id": "7Aug_Summary_31",
+    "date": "2025-08-07",
+    "student_name": "ANNEM VENKATA KISHAN KUMAR REDDY ",
+    "roll_number": "22bcs013",
+    "summary": "Brief knowledge about language model, one hot vector and how input is given in the form of word embeddings and how you can predict the next word based on the input or the average of word embeddings. and also how neurons play a key role in calculating weights and how they are calculated and also about  cross entropy i-e loss is calculated and the next word can be predicted. and a little knowledge about sparse and dense vectors."
+  },
+  {
+    "id": "7Aug_Summary_32",
+    "date": "2025-08-07",
+    "student_name": "G Rohith Yadav",
+    "roll_number": "22bcs041",
+    "summary": "An overview of the large language model was taught. The basic intuition of the large language model was taught using hidden markov mode.  Language models uses the chain rule, but it is not conditional probability, it learns both the input and output so it is indeed learning the joint probability which is known as auto regressive models. Input corpus is tokenized where each word is assigned an index. One hot vector representation was form of tokenization that was explained. How cross entropy loss play a role in predicting the probability of sentences and how it depends on the corpus"
+  },
+  {
+    "id": "7Aug_Summary_33",
+    "date": "2025-08-07",
+    "student_name": "Deependra Kumar Singh",
+    "roll_number": "23BCS039",
+    "summary": "A language model predicts the likelihood/probability of a sequence of words, helping machines understand human language. Building one starts with preparing data, which involves cleaning and structuring textual input. Tokenisation splits text into smaller units like words or subwords. These tokens are then converted into numerical form using one-hot encoding or embedding layers for better semantic representation. The language model architecture includes an input layer for token vectors and an embedding layer that captures word meanings in dense vectors. During training, the model learns word patterns from data. Finally, the average word vector may be used for summarization or sentence representation."
+  },
+  {
+    "id": "7Aug_Summary_34",
+    "date": "2025-08-07",
+    "student_name": "Nirbhay Gupta",
+    "roll_number": "23bec032",
+    "summary": "llms uses neural networks, they\u2019re kinda like smart systems that learns patterns from data, kinda like how our brain does. Activation functions helps them decide what to \u201cfire\u201d or pass on, so they can learn complex stuff. Embeddings turn words or data into numbers so machines can actually understand it. Word2Vec is one way to do that it gives meaning to words with numbers, so similar words end up close together. there is something known as cosine similarity which help in this process. All of these things together helps machines understand language, recognize pics, and make good guesses or predictions."
+  },
+  {
+    "id": "7Aug_Summary_35",
+    "date": "2025-08-07",
+    "student_name": "Shamanth Rao ",
+    "roll_number": "23bec049 ",
+    "summary": "Neural networks are used in LLMs, they learns from patterns in data, kinda like our brain but not really. Activation functions are what let them decide what information is important. Embeddings help turn words into numbers, cause machines don\u2019t understand words like we do. Word2Vec is one technique that does that\u2014putting similar words close in space. With all this, machines can understand language, see pictures, and make guesses about things."
+  },
+  {
+    "id": "7Aug_Summary_36",
+    "date": "2025-08-07",
+    "student_name": "Prachit Deshinge",
+    "roll_number": "22BCS087",
+    "summary": "We had studied the language model which is based on the probability of the sequence of words where we saw the chain rule furter we studied the tokenization where we saw one hot encoding and it's limitations so to overcome this we we introduce the embedding layer which will convert the space matrix to the dense also we saw the cross entropy loss then we saw the word embedding where we saw how the context of the corpus can get the good results as the word will now have the context of the data also it's limitations of been static and not dinamic changing based on the corpus and so further we will go to self attention."
+  },
+  {
+    "id": "7Aug_Summary_37",
+    "date": "2025-08-07",
+    "student_name": "Navya sree ram kumar chowdary ",
+    "roll_number": "Cs22b1039 ",
+    "summary": "We learned about language models and how chain rule is used, also did tokenization and one hot encoding stuff. Saw feed forward neural nets too and why one hot encoding not good enough. Then we studied word embeddings and how they comes from input layer through neural nets. Word2Vec and Glove are static type embeddings we seen too."
+  },
+  {
+    "id": "7Aug_Summary_38",
+    "date": "2025-08-07",
+    "student_name": "Nachiket Ganesh Apte",
+    "roll_number": "22BDS041",
+    "summary": "GENAI considers joint probability and not discriminative probability as is the case in other models. For training GENAI model, we need to have a corpus of words (self - supervised learning). We use embeddings instead of one hot encoding to reduce dimensionality. Embeddings are the weights in between input layer and embedding layer. These weights are derived by training. Word embeddings depend on dataset and hence are static. Eg Word2vec, GloVe. Transformers can make embeddings dynamic(self-attention mechanism)."
+  },
+  {
+    "id": "7Aug_Summary_39",
+    "date": "2025-08-07",
+    "student_name": "Manikesh Kumar",
+    "roll_number": "23bds032",
+    "summary": "Discriminative AI vs Generative AI Artificial Intelligence (AI) Machine Learning (ML):  AI, ML, NN, DL and GAI Supervised Learning \u2013Unsupervised Learning Semi-Supervised Learning Meta, Multimodal, Continual Learning Companion Mode of Generative AIVariational Autoencoders (VAEs) Generative\n AI\n Capabilities\n Text generation\n Image generation\n Audio generation\n Video generation\n Code generation\n Data generation & augmentation Large Language Models (LLMs) chain rule, steps for language model, build vocabulary, corpus, ffnn, cross entropy loss function. Hidden layer. Embedding layer. Output layer. Index word. One hot encoding"
+  },
+  {
+    "id": "7Aug_Summary_40",
+    "date": "2025-08-07",
+    "student_name": "Deepak sharma",
+    "roll_number": "cs22b1024",
+    "summary": "Tokenisation, which is the process of dividing sentences into smaller units like words or letters, was covered in today's lesson. One-hot encoding, in which every word is converted into a vector with a 1 in one location and 0s in the others, was another topic we covered. However, because it generates large vectors and fails to illustrate the relationships between words (for instance, \"king\" and \"queen\" have entirely distinct appearances), this approach is not suitable for deep learning. Therefore, it isn't helpful for comprehending meaning. Because word embeddings are more effective at illustrating the meaning and relationship between words, we employ them for this purpose."
+  },
+  {
+    "id": "7Aug_Summary_41",
+    "date": "2025-08-07",
+    "student_name": "Viraj Surana",
+    "roll_number": "22BDS064",
+    "summary": "During this class, we explored language models\u2014the engines behind predictive text\u2014learning how they estimate the probability of word sequences using the chain rule. We saw that one-hot vectors, while simple, create sparse representations, making learning inefficient. Enter embedding layers: compact, dense vectors that capture word meanings and relationships. We dissected how embeddings are trained\u2014mapping each word index to a low-dimensional vector through a lookup table\u2014and integrated seamlessly into neural networks, feeding into hidden layers. These embeddings not only shrink model size but also reveal semantic connections, boosting performance in tasks like machine translation and sentiment analysis, enabling natural language understanding."
+  },
+  {
+    "id": "7Aug_Summary_42",
+    "date": "2025-08-07",
+    "student_name": "Nelabhotla Anand Siva Ram",
+    "roll_number": "CS23B1051",
+    "summary": "In a Language model , we attempt to complete a sentence in a probabilistic manner,in the hopes of a probability distribution able to mimic complex sentence formation. The sentence is split into several components and linked, so that probability is calculated. We initially used a one-hot encoding, which turns out to be quite inefficient due to it taking significant space and its inability to capture semantic relations. Probability is calculated using a neural network, and at the end, using a softmax activation function, probability is calculated and used in the loss function (Cross-Entropy process). Embeddings capture semantic meanings. However they are unable to capture context. Transformer come into play to provide context"
+  },
+  {
+    "id": "7Aug_Summary_43",
+    "date": "2025-08-07",
+    "student_name": "Deva anand M",
+    "roll_number": "CS23B1020",
+    "summary": "word embeddings are static, meaning each word has a fixed vector. However, in transformers, embeddings are dynamic and change based on context. Softmax is used at the output layer to calculate the probability of each possible next word. Language models predict the next word using input passed through an embedding layer. One-hot encoding can mislead neural networks, as binary values might be wrongly interpreted as weighted importance, unlike learned word embeddings."
+  },
+  {
+    "id": "7Aug_Summary_44",
+    "date": "2025-08-07",
+    "student_name": "Aryan Anilkumar Talikoti ",
+    "roll_number": "23bcs018",
+    "summary": "Today we learned about neural networks for text. The input corpus is tokenized and converted into word embeddings, which are dense, low-dimensional vectors. These embeddings are fed to the hidden layers, often using a Transformer architecture, which excels at capturing complex relationships. The final output is a probability distribution over the vocabulary for the next word. The loss is then calculated using cross entropy loss function and used to update the network weights. We also explored contextual embeddings, where a single word like \"king\" , \"queen\" can have different vectors depending on the context it is used."
+  },
+  {
+    "id": "7Aug_Summary_45",
+    "date": "2025-08-07",
+    "student_name": "Vimal N B",
+    "roll_number": "24PHDEC10",
+    "summary": "Today's  class discussed about-previous class,recap of generative AI, descriminative create new output ,overview of LLM-find probalitity,one hot vector,transformer learning FFNN,predict next word,cross entropy loss function, contextual meaning,neural network,LLM WORD EMBEDDINGS VECTOR DEPENDS ON DATASET,Neural language models -word embeddings, word similarity and semantics ,learnin word embeddings from input layer"
+  },
+  {
+    "id": "7Aug_Summary_46",
+    "date": "2025-08-07",
+    "student_name": "Ankit Kushwaha",
+    "roll_number": "23BDS008",
+    "summary": "I understood that we use chain rule for language model which are autotegressive in nature , for neural network we go step by step as corpus- tokenization- one hot vector- embedding layers- hidden layer- then output layer \nWe soft max function to get the appropriate probabilities for checking which has more weight \nTo know the contextual meaning and towards which has more biased as we saw the example of apple in terms of technology or taste \nAs words embedding are static in nature so we use self attention to convert in contextual embedding \n\nWe also saw that word2vec and glove are used for word embedding which are static in nature \nWe also saw the architectural of n"
+  },
+  {
+    "id": "7Aug_Summary_47",
+    "date": "2025-08-07",
+    "student_name": "Amritanshu Aditya",
+    "roll_number": "23BCS013",
+    "summary": "Today's class started with a recap of Generative AI vs Discriminative AI. Then we started with the overview of the Language models. Language Models work by giving probability of a sequence of a words coming together. We then looked at the steps on how to build a Language Model. \nFirstly, we create the input output pairs to feed to the network.\nThen we looked at the problem of indexing vs how One hot vector solves the issue so that our model does not mistake the indexes for priority.\nWe looked at the sparsity problem of One hot vector and how embedding layers can solve this dimensionality issue. After getting the probability of the next word we use Cross Entropy Loss to back propagate the error for weight update. We then understood how word embedding can be generated used Language models and shortcomings of these static embedding and how self attention can be used to generate contextual embedding."
+  },
+  {
+    "id": "7Aug_Summary_48",
+    "date": "2025-08-07",
+    "student_name": "Meghana kommana",
+    "roll_number": "22bcs054",
+    "summary": "Neural networks serve as backbone enabling both predictions and generations\nCreativity generation is done but models like GAN, VAE, transformers , diffusion models etc.\nOverview of LLM:\nTask of language model is to estimate \u2014probability of sequence of words,\nIt uses chain rule which is a joint probability where the models learns both input and output together, and so it is a autoregressive model as it learns to predict next word with the help of previous predictions.\nWords are converted to indices which are then converted to one-hot vector which are then converted to neutral networks (this one-hot vector acts as a sparse binary vector)\nThe weights in the input layer and embedding layer share their weights and not change. These input/embedding layers are concatented which gives hidden layer\nTo calculate loss\nThe probability of next words may vary or flip according to corpus"
+  },
+  {
+    "id": "7Aug_Summary_49",
+    "date": "2025-08-07",
+    "student_name": "Ashutosh Singh",
+    "roll_number": "CS22B1013",
+    "summary": "In class, we started with agency in AI and then moved into one-hot encoding for categorical data. Such data is treated as static vectors and given to a neural network. The model selects one class from among many according to the predicted probability. To assess openly how close this answering is to the real answer, we use entropy, particularly cross-entropy, as a guiding attribute for model training. We also drew brief references to deep neural networks that enable them to learn more complex data patterns with several layers."
+  },
+  {
+    "id": "7Aug_Summary_50",
+    "date": "2025-08-07",
+    "student_name": "Rajat sharma",
+    "roll_number": "Cs22b1044",
+    "summary": "Today class (dated 07 August) served as a effective way for me to revise the generative ai concept like one hot vector, use of conditional probability for the calculation of probability of each word in the language model. For example in the class we discuss the what is the probability of the word 'fish' coming in the sentence. Also things like entropy loss, static vector and also answer the question how transformer was invented and what was the problem in the previous models."
+  },
+  {
+    "id": "7Aug_Summary_51",
+    "date": "2025-08-07",
+    "student_name": "Venkatesh Dhangar ",
+    "roll_number": "23bcs041",
+    "summary": "Learnt about autoregressive model that represents joint probability distribution using chain rule. One hot vector used for binary representation of words in a sentence. Learnt about embedding layer to map discrete inputs."
+  },
+  {
+    "id": "7Aug_Summary_52",
+    "date": "2025-08-07",
+    "student_name": "Aryan Jaiswal",
+    "roll_number": "22BCS018",
+    "summary": "In today\u2019s session, we began by revising the previous class and then explored the structure of neural networks, including dense and hidden layers, and activation functions. We discussed one-hot encoding and its limitations, leading to the use of embeddings for efficient and meaningful word representation. We learned about Word2Vec and how its embeddings can be reused via transfer learning. Tokenization was introduced as a way to convert text into tokens. We also discussed language models, covering autoregressive models, joint probability, and self-supervised learning, which helps in training models without labeled data. The session covered key Language model building blocks."
+  },
+  {
+    "id": "7Aug_Summary_53",
+    "date": "2025-08-07",
+    "student_name": "Krishna Faujdar ",
+    "roll_number": "Cs23b1036",
+    "summary": "Loss function, hot code encoding"
+  },
+  {
+    "id": "7Aug_Summary_54",
+    "date": "2025-08-07",
+    "student_name": "Madhan S",
+    "roll_number": "22BDS036",
+    "summary": "Basics of neural network(language model), Next word prediction using neural network, embedding generation from text input using one hot vector, word2vec."
+  },
+  {
+    "id": "7Aug_Summary_55",
+    "date": "2025-08-07",
+    "student_name": "Palshini B Limbani ",
+    "roll_number": "24MTRCS02",
+    "summary": "1.Descriminative AI vs Generative AI\n2.Language model architecture where components transfer input text that the model can process\n3. LMA: embedded layering (transfers discrete input tokens into continuous token)\nHere embedded layering acts as lookup table\nWhere each is assigned a unique vectors which gets the network learns \nEx dimensions space , vector n length etc"
+  },
+  {
+    "id": "7Aug_Summary_56",
+    "date": "2025-08-07",
+    "student_name": "Atharva Satish Attarde",
+    "roll_number": "22BCS021",
+    "summary": "Language Model tries to estimate joint probability distribution of corpus. Trained in self supervised way with a specific context window (sliding window). For each word in vocab we assign one unique id. But using this id directly makes model give higher weightage to higher indices, so we prefer to use one hot encoding. One hot encoding is sparse. high dimensional and uncorrelated. Solution is to use word embeddings which are basically weights form embedding layer of language model. Word embeddings like Word2Vec or Glove works quite good but they suffer from problem of average meaning.  The meaning learnt is highly correlated to occurrence of that word in corpus, but at test time if word appear in different context the static embeddings i.e word embeddings do not perform well. Solution to this problem is contextual embeddings which we can get using self attention mechanism used in transformer architecure."
+  },
+  {
+    "id": "7Aug_Summary_57",
+    "date": "2025-08-07",
+    "student_name": "Shreya Sanjay Khaire",
+    "roll_number": "cs22b1052",
+    "summary": "A language model uses architectures like RNNs, LSTMs, or Transformers to understand and generate text. Modern models like GPT use Transformer architecture for better context handling. Words are converted into embeddings\u2014numerical vectors that capture meaning and similarity between words. The model predicts the next word by calculating probabilities based on the previous words. It chooses the word with the highest probability to form natural sentences. This process powers chatbots, translators, and autocomplete features seen in everyday applications like ChatGPT or Google Translate."
+  },
+  {
+    "id": "7Aug_Summary_58",
+    "date": "2025-08-07",
+    "student_name": "Madhu R Koravanavar ",
+    "roll_number": "25phdda01",
+    "summary": "In today's class we have learnt about language model definition and it is a joint probability and it is also called auto regressive model , which will produce the  probability  for the sequence  and also use chain rule to over come that we are going to use one hot encoding technique and  also learnt about one hot vector and also learnt about how to convert one hot vector to embedding vector and l about the neural network and neurons ,about complete architecture  how it works and calculation of possible probability of the outcome and also learnt about cross entropy loss and learning word embedding from input layer"
+  },
+  {
+    "id": "7Aug_Summary_59",
+    "date": "2025-08-07",
+    "student_name": "Shaik Izhaar Ahmed",
+    "roll_number": "23bds053",
+    "summary": "Language models use previous words probability to predict the next word in sequence by learning the patterns of data, words first are modified into one hot vectors but this is sparse vector so we make it dense by embedding and give it to neural network and then it calculates cross entropy loss for predicting error and then it predicts better words we can see this model in word2vec it follows same way to generate natural language and also the embedding is done on the basis to give some meaningful way."
+  },
+  {
+    "id": "7Aug_Summary_60",
+    "date": "2025-08-07",
+    "student_name": "pratibha",
+    "roll_number": "24phddi10",
+    "summary": "today class started with recap of last class like AI terminology the what is gen ai  capabilities of ai example each of the capabilities individually  and start the class  language model  and understand the overview of language model next how to build the model we learn why use one hot vector and problem and solution .after that language model architecture for input layer and FFNN and what are the word embedding and limitation."
+  },
+  {
+    "id": "7Aug_Summary_61",
+    "date": "2025-08-07",
+    "student_name": "S Nomtha Prakash ",
+    "roll_number": "22bcs103",
+    "summary": "An overview of LLM was discussed in class.We first discussed briefly about neural networks and then moved over to the architecture of LLM that comprises of the following layers: input layer, embedded layer, hidden layer and output layer. Regarding the input layer, the inputs are converted to tokens and then one-hot encoded and later pushed over to the embedded layer. One hot encoding is done in order to provide equivalent values to the tokens i.e the inputs. We then discussed entropy loss that is calculated after the outputs are generated."
+  },
+  {
+    "id": "7Aug_Summary_62",
+    "date": "2025-08-07",
+    "student_name": "Sankeerth ",
+    "roll_number": "22bec015 ",
+    "summary": "Today, we explored the basics of Large Language Models (LLMs). We discussed what a language model is and how it predicts the next word in a sequence using prior context. The process of tokenization was explained, where text is split into tokens for model input. We also learned about the embedding layer that transforms tokens into vector representations, followed by hidden layers for processing, and the output layer for predictions. Concepts like one-hot vectors and static word embeddings were introduced. Examples showed how a word like \u201capple\u201d can relate to both technology and taste, depending on the context and learned embeddings."
+  },
+  {
+    "id": "7Aug_Summary_63",
+    "date": "2025-08-07",
+    "student_name": "P Dinesh karthik",
+    "roll_number": "22bcs085",
+    "summary": "Recap of previous class and then Overview of large language models,task is to estimate the probability of the next word given the knowledge of previously occured words,using the chain rule,self supervised data,corpus is our sentences,vocabulary consists of all our words in the corpus,initially we represent the sentences in corpus as count vector and then we used one hot vectors,but since all the vectors have equal importance or weightage,we use weights between the input layer and embedding layer and the representation of the embeddings will be depending on the number of neurons,i.e number of dimensions of embeddings is the same as number of neurons,we heard about hidden layer and then in output layer we calculate the probability of all the words that could come later and choose the one with most probability,we heard about word2vec but they have static in nature as they collect average meaning"
+  },
+  {
+    "id": "7Aug_Summary_64",
+    "date": "2025-08-07",
+    "student_name": "Pranay Ch",
+    "roll_number": "22bcs088",
+    "summary": "In today\u2019s lecture, we explored how language models process input and generate output. We discussed input encoding methods like one-hot vectors and how these are transformed into embeddings. These embeddings are amplified through the embedding and hidden layers, producing output probabilities for the next word. We also covered the use of the cross-entropy loss function to measure prediction accuracy, followed by backpropagation to update model weights and minimize loss. Additionally, we examined the role of context in language understanding, highlighting the limitations of static embeddings and the advantages of dynamic embeddings for better capturing semantics and contextual meaning."
+  },
+  {
+    "id": "7Aug_Summary_65",
+    "date": "2025-08-07",
+    "student_name": "Gokul Gorthi",
+    "roll_number": "22bds026",
+    "summary": "Language model predicted next sentence for words coming from after auto sentence format like different sentence softmx output neural language model are LMS learn to predict neat word from previous context like concent sentence format next new sentence that called language model predicted."
+  },
+  {
+    "id": "7Aug_Summary_66",
+    "date": "2025-08-07",
+    "student_name": "Manas Deshmukh",
+    "roll_number": "23BEC025",
+    "summary": "In today's class i learned about autoregressive model which represents joint probability distribution. Also I learned about one hot vector and it's uses. I also learned about embedded layer which is used to map discrete data. I also learned about the importance of corpus which is very important in LLM. One hot vector is a binary vector representing a single item in vocabulary."
+  },
+  {
+    "id": "7Aug_Summary_67",
+    "date": "2025-08-07",
+    "student_name": "V Shanmukha Sai ",
+    "roll_number": "22bcs135",
+    "summary": "Language models are used to estimate the probability of the sequence of words, which means it gives a score how correct is the order of words. Language models uses the chain rule, but it is not conditional probability, it learns both the input and output so it is indeed learning the joint probability which is known as auto regressive models. Input corpus is tokenized where each word is assigned an index, it is not good to load this directly to model, so we use one hot encoding which is a spare vector which gives equal distribution to all the words in the corpus. This method has a limitation it takes up a lot of memory, so it doesn't capture the meaning, so we use embeddings which are weights that are obtained after training the model which are dense vectors. These embeddings capture the semantic meaning of the words. These embeddings are mostly static in nature which are average in nature, transformers can be used to get contextual.embeddings"
+  },
+  {
+    "id": "7Aug_Summary_68",
+    "date": "2025-08-07",
+    "student_name": "Jalluri Samtusta ",
+    "roll_number": "22bec021 ",
+    "summary": "The probability of the next vector. How the llm are used to generate the next word prediction. So some of the methods used are one hot vector. We give the index to the words in one hot vector and calculate the probability of the next accordingly. The other method is that we give the word embeddings to the words and calculate the  probability  of the next word. The probability of next words may vary or flip according to corpus."
+  },
+  {
+    "id": "7Aug_Summary_69",
+    "date": "2025-08-07",
+    "student_name": "Cheera Sai Sathwik ",
+    "roll_number": "23bcs036",
+    "summary": "Neural networks are a type of machine learning model inspired by the human brain. They consist of layers of interconnected nodes (neurons) that process data and learn patterns. Each connection has a weight that adjusts during training to minimize errors. Neural networks are especially useful for tasks like image recognition, language processing, and prediction. They work by passing input data through layers, applying mathematical functions, and producing an output. With enough data and training, they can make accurate decisions or classifications. Advanced versions, like deep neural networks, have many layers and are used in applications like AI, robotics, and self-driving cars."
+  },
+  {
+    "id": "7Aug_Summary_70",
+    "date": "2025-08-07",
+    "student_name": "Kalyan Jakkoju ",
+    "roll_number": "23bec022 ",
+    "summary": "I have learned about neural networks here it will generate the input from the past inputs but every word should be represented in internal representation now this representation is called as word embeddings, they initially static embeddings by functioning it through self attention they are generated as contextual embeddings for this who has more probability that can be choosen as the next word in the sentence"
+  },
+  {
+    "id": "7Aug_Summary_71",
+    "date": "2025-08-07",
+    "student_name": "Pachabhatla Dhanush",
+    "roll_number": "cs23b1053",
+    "summary": "So i learned about the concepts of nlp, llms  in this class, like one hot encoding, word2vec which is a important step to convert words to numbers, and understood how llms work like first they get tokenized then we can we make the unsupervised to supervised as we take the last word of the sentence as target and whatever below is whereas in transformers the weights of word vector changes dynamically through concept called self attention, meaning of word can be changed according to context of sentence which is amazing i guess , this solves sparcity, extracts semantic info which is required for network to learn patterns."
+  },
+  {
+    "id": "7Aug_Summary_72",
+    "date": "2025-08-07",
+    "student_name": "Nayan kumar biradar",
+    "roll_number": "22bcs075",
+    "summary": "So Today We have learned about Overview of Large language model. Starting with the example. Where 3 sentences were given. Where we need to estimate the probability of a sequence of words. Where the weights of the word are used and we will use the chain rule \n\nExample - P(\"fish\"|\"for all the\"), P(\"swim\"|\"the fish\") \nFor example Language model will give the probability as 0.4/0.5\n\nGenerally in Generative model we don't use conditional probability. \nWe will feed the word indices directly to neural network\n\nNext we learnt about tokenization \nBuild vocabulary from corpus \n\nAnd learnt about one hot encoding \n\nWe will be estimating the next word using the previous word (using a sliding window of size 3-->1) \n\nWe will create a the input/output pair to train the model\n\nNext we learnt about how to calculate loss function\n\nAnd lastly word embedding limitations"
+  },
+  {
+    "id": "7Aug_Summary_73",
+    "date": "2025-08-07",
+    "student_name": "Manish B. Gaikwad ",
+    "roll_number": "CS22B1025",
+    "summary": "Today's lecture started with a brief history of AI, ML, Deep Learning, and GenAI in order to help me understand their evolution. Then, we discussed one-hot encoding and its limitations due to sparsity. To get past this, we considered the idea of converting sparse vectors into dense ones (possibly embeddings). The class then delved into notions of probability, static vectors, and entropy loss: ways that models handle uncertainty and judge their predictions. All in all, the session tied core AI concepts to some hands-on encoding and evaluation methods, helping me get a better idea of how data is represented and learned upon in machine learning."
+  },
+  {
+    "id": "7Aug_Summary_74",
+    "date": "2025-08-07",
+    "student_name": "Mokshagna ",
+    "roll_number": "23bcs056",
+    "summary": "Started with what discussed in last class \nMainly discussion on capability of gen ai\nDiscussion on text generation\nPopular LLM models and real world applications \nWord2vec"
+  },
+  {
+    "id": "7Aug_Summary_75",
+    "date": "2025-08-07",
+    "student_name": "Sai Aravind",
+    "roll_number": "23bds075",
+    "summary": "Large Language Models (LLMs) are powerful deep learning models that use a transformer architecture to process and generate human language. They are trained on vast amounts of text and code, allowing them to understand context and relationships between words on a massive scale. Their architecture, which includes self-attention mechanisms, enables them to weigh the importance of different words in a sequence, making them highly effective at tasks like summarization, translation, and text generation.\n\nThis was an overview of LLMs."
+  },
+  {
+    "id": "7Aug_Summary_76",
+    "date": "2025-08-07",
+    "student_name": "Talla Vishnu Kranth Reddy",
+    "roll_number": "CS22B1058",
+    "summary": "In today's class what i learnt is I've got a handle on what a language model is basically,it's a way to figure out how likey a ssequence of words is. I also learned about the tokenization, and the neural network side of things ,specially how a Feed Forward Neural Network(FFNN) and cross entropy loss are used to bulid and train these models.I understand that these embeddings are static meaning their meaning is fixed once they're trained on a dataset"
+  },
+  {
+    "id": "7Aug_Summary_77",
+    "date": "2025-08-07",
+    "student_name": "B.Dinesh",
+    "roll_number": "23bcs027 ",
+    "summary": "A neural network is a computational model inspired by the human brain, designed to recognize patterns and solve complex problems. It consists of layers of interconnected nodes (neurons), where each connection has a weight that is adjusted during training. Input data passes through the network, and each layer transforms it using activation functions to learn features. Neural networks are widely used in tasks like image recognition, natural language processing, and forecasting. They learn from data through a process called backpropagation, improving accuracy over time. Advanced types include convolutional and recurrent neural networks, used for specialized applications like vision and sequence analysis."
+  },
+  {
+    "id": "7Aug_Summary_78",
+    "date": "2025-08-07",
+    "student_name": "BC Jaswanth Reddy",
+    "roll_number": "CS22B1022",
+    "summary": "we discussed long chain model,cross-entropylosss step by step expansion, language model architecture,neural language model,input layer of word embeddings, word embeddings capture semantic features and averege meaning, self at"
+  },
+  {
+    "id": "7Aug_Summary_79",
+    "date": "2025-08-07",
+    "student_name": "S Siva Tejananda Reddy",
+    "roll_number": "23bec053",
+    "summary": "NLMs predict the next word in a sequence by analyzing the preceding context. The process starts with creating a vocabulary and tokenizing the input. Training data is prepared as context target word pairs. This model often a feed forward neural network, has an input layer with one hot vector, an embedding layer for dense word embeddings, hidden layers to learn patterns, and an output layer to predict probabilities. These embeddings capture word meanings, but traditional ones like Word2Vec are static. Self attention creates context based embeddings. The model is trained using cross-entropy loss and generates text according to that."
+  },
+  {
+    "id": "7Aug_Summary_80",
+    "date": "2025-08-07",
+    "student_name": "Smaran Reddy",
+    "roll_number": "Cs23b1011",
+    "summary": "we learned how to represent words as numbers so that computers can understand them better. This is called word embedding. We used something called the softmax function to find the chance (or probability) of one word appearing near another. For example, if we see the word \u201cking,\u201d words like \u201cqueen\u201d or \u201croyal\u201d might appear close by. The model learns from lots of text and slowly understands which words are related. By doing this, similar words get similar number representations.It\u2019s like teaching the computer the meaning of words through examples."
+  },
+  {
+    "id": "7Aug_Summary_81",
+    "date": "2025-08-07",
+    "student_name": "Saksham kamble",
+    "roll_number": "23bcs063",
+    "summary": "Neural language models generate the next word in a sequence by first breaking down text into tokens and forming context-target pairs from a large dataset. Typically built using feedforward neural networks (FFNNs), these models start with one-hot encoded vectors, which are then passed through an embedding layer to learn fixed word embeddings that reflect semantic meaning. However, a key limitation of these static embeddings is their inability to reflect word meaning based on surrounding context. This issue is addressed through the use of *self-attention*, which allows the model to create dynamic, context-aware word representations. The training process relies on the cross-entropy loss function, which helps the model improve its predictions and eventually generate coherent and meaningful text."
+  },
+  {
+    "id": "7Aug_Summary_82",
+    "date": "2025-08-07",
+    "student_name": "K V Jaya Harsha",
+    "roll_number": "CS23B1034",
+    "summary": "Learned about\n\nLLMS\nOHE\nWORD EMBEDDINGS\nERROR FUNCTIONS\nCROSS ENTROPY"
+  },
+  {
+    "id": "23Aug_Summary_1",
+    "date": "2025-08-23",
+    "student_name": "Deepak sharma ",
+    "roll_number": "Cs22b1024 ",
+    "summary": "We studied model selection from a wide range of models, including foundational models trained for specific tasks, and learned the steps to load a text generation model while controlling its output using parameters like temperature and top_p, where a high temperature increases creativity by allowing rare tokens and top_p decides how many tokens are considered. We also explored LangChain models, different types of AI models such as language models and embedding models, compared open-source and closed-source models, and understood the setup and a basic tutorial of LangChain."
+  },
+  {
+    "id": "23Aug_Summary_2",
+    "date": "2025-08-23",
+    "student_name": "Jyoti Gadad",
+    "roll_number": "24PHDCS08",
+    "summary": "LangChain helps in building pipelines where an LLM is connected with external tools, memory, vector databases, and APIs. It supports features like prompt chaining, retrieval-augmented generation (RAG), and agents. \nChat models are a type of Large Language Model (LLM) that are specifically fine-tuned and optimized for multi-turn conversations with humans. Instead of just predicting the next word (like a raw language model), a chat model is trained for Conversation. VS Code is very useful when working with LangChain. \nIn LangChain, an embedding model is a model that converts text (or other data) into vectors (numerical representations) so that semantic meaning can be captured.\nOpenAI Models are Powerful LLMs (ChatGPT / GPT-4 / GPT-5) they are Known for high accuracy, reasoning, and strong instruction-following. Widely used in chatbots, tutoring systems, coding assistants, and RAG applications. \nHugging Face Endpoint is basically a cloud-hosted API that run a machine learning model from the Hugging Face Hub without needing to download, set up, or manage it on local machine."
+  },
+  {
+    "id": "23Aug_Summary_3",
+    "date": "2025-08-23",
+    "student_name": "Aditya Gupta ",
+    "roll_number": "Cs22b1003 ",
+    "summary": "In today\u2019s session, we focused on model selection and explored different types of AI models. We looked at foundational models that are trained for specific tasks and discussed how to load a text generation model. We also learned how output can be controlled using parameters such as temperature\u2014which increases creativity by allowing rare tokens\u2014and top_p, which determines the range of tokens considered during generation. Along with this, we studied Langchain models, understood the difference between language models and embedding models, compared open-source and closed-source models, and went through the setup process with a basic LangChain tutoria"
+  },
+  {
+    "id": "23Aug_Summary_4",
+    "date": "2025-08-23",
+    "student_name": "Aman Chaurasia",
+    "roll_number": "CS22B1007",
+    "summary": "Today, I learned about the implementation of chat models using Hugging Face and how they can be applied in building intelligent conversational systems. I explored the concepts of dynamic and static chatbots, understanding how dynamic chatbots adapt to user inputs while static ones follow predefined flows. Additionally, I studied embedding models, which are used to represent text in vector space, enabling better semantic understanding and retrieval in language applications."
+  },
+  {
+    "id": "23Aug_Summary_5",
+    "date": "2025-08-23",
+    "student_name": "Manikesh Kumar",
+    "roll_number": "23bds032",
+    "summary": "Prompt engineering, LLM model, knowledge, fine tuning, iterative process, no prompt id perfect, chatgpt, feed process response, satisfied, not, information, output, edge case, pef, row rank, parameter efficient, technique , structure, context learning input output system user classify negative positive summarization entity. Clear precise instruction. Hallucination father son teacher tone response agentic triple-it dharwad feature creative token probability parameter engineering use one shot few tree of thought query expert structure apple this is what look like thinking understand meaning ok so then way time majority language know that online iiit"
+  },
+  {
+    "id": "23Aug_Summary_6",
+    "date": "2025-08-23",
+    "student_name": "VIMAL NB",
+    "roll_number": "24PHDEC10",
+    "summary": "LLM Model types and their uses....loading text generation step by step :import liberaries,Load model, load tokenizer, create pipeline,apply prompt template  enAI Models are Powerful LLMs (ChatGPT / GPT-4 / GPT-5) they are Known for high accuracy, reasoning, and strong instruction-following. Widely used in chatbots, tutoring systems, coding assistants, and RAG applications. \nHugging Face Endpoint is basically a cloud-hosted API that run a machine learning model from the Hugging Face Hub without needing to download, set up, or manage it on local machine. We studied model selection from a wide range of models, including foundational models trained for specific tasks, and learned the steps to load a text generation model while controlling its output using parameters like temperature and top_p, where a high temperature increases creativity by allowing rare tokens and top_p decides how many tokens are considered,embedding models,hugging face API.application of embedding_semantic search,documents searching about what we need"
+  },
+  {
+    "id": "23Aug_Summary_7",
+    "date": "2025-08-23",
+    "student_name": "Smaran Reddy",
+    "roll_number": "cs23b1011",
+    "summary": "Today\u2019s class was about understanding foundation models and how they serve as universal models for a wide range of tasks. I also learned how parameters like temperature can control randomness in outputs and how top_p helps in filtering word choices to make responses more focused. We were introduced to LangChain, a framework that connects language models with external tools, and finally, I got to see all this in action during a hands-on LLM demo. It really helped me understand both the theory and practical side of working with large language models."
+  },
+  {
+    "id": "23Aug_Summary_8",
+    "date": "2025-08-23",
+    "student_name": "Penumarthi navya sree ram kumar chowdary ",
+    "roll_number": "Cs22b1039 ",
+    "summary": "In today\u2019s session, we explored how foundational models can be adapted and controlled for different tasks. Instead of training a model from the ground up, I learned that fine-tuning an existing model is a more efficient approach. We also went through the process of loading a text generation model with the help of a library. Another important part of the lesson was understanding how to guide a model\u2019s output by adjusting parameters such as temperature and top-p, which influence the creativity and variety in responses. Towards the end, we were introduced to LangChain, a framework designed for building more advanced and structured applications using large language models."
+  },
+  {
+    "id": "23Aug_Summary_9",
+    "date": "2025-08-23",
+    "student_name": "Bandaru Usha Naga Sri",
+    "roll_number": "cs22b1018",
+    "summary": "We explored the essential ideas behind working with and managing foundational models. The session began with understanding how fine-tuning a foundational model for a particular task is more practical than building one from scratch. I also learned how to load a text generation model using a library. A key highlight was learning how to guide model outputs by tweaking parameters such as temperature and top-p, which influence the randomness and variety of responses. Lastly, we were introduced to LangChain, a framework designed for creating advanced applications with LLMs."
+  },
+  {
+    "id": "23Aug_Summary_10",
+    "date": "2025-08-23",
+    "student_name": "Baswa Tanusree Reddy",
+    "roll_number": "CS22B1020",
+    "summary": "how to use and control large language models. We began by learning the difference between a foundational model\u2014a massive, pre-trained model\u2014and how it can be fine-tuned on a smaller dataset for a specific task. We then covered the practical side of things, specifically how to load a text generation model into a development environment. A key part of the session was understanding how to control model output using parameters like temperature and top-p. These settings are crucial for adjusting how creative or deterministic the model's responses are. Finally, we were introduced to LangChain, a framework that makes it easier to build sophisticated applications by connecting LLMs with other data sources and tools. I also learned that using these parameters helps to manage the trade-off between the quality and variety of the generated output. Understanding these concepts is essential for anyone looking to build reliable and effective LLM-powered applications."
+  },
+  {
+    "id": "23Aug_Summary_11",
+    "date": "2025-08-23",
+    "student_name": "Soham bit",
+    "roll_number": "CS23B1067 ",
+    "summary": "Today we learned Foundation models\nThen we implemented different llms with the use of langchain using their api keys and then we learned about vector embeddings how we can create them and use them to compare documents we also learned the usage of temperature to vary the output of the model between exploration and exploitation"
+  },
+  {
+    "id": "23Aug_Summary_12",
+    "date": "2025-08-23",
+    "student_name": "Ashutosh Singh",
+    "roll_number": "CS22B1013",
+    "summary": "This lecture was on detailed ideas about AI models, emphasizing Language Models (LMs), the generative AI core. It made a distinction between Large Language Models (LLMs) and Chat Models, the latter being for an interactive, conversational experience with a nice UI. The lec also gave informational details about Embedding Models, which provide semantic representation to any text, and also talked about the differences between open-source and closed-source models. \nLastly, explained the mechanisms of output control of the model, such as temperature and Top-p, in providing a level of randomness in words to be generated. Hence, a LangChain setup_demo was demonstrated."
+  },
+  {
+    "id": "23Aug_Summary_13",
+    "date": "2025-08-23",
+    "student_name": "Viraj Surana",
+    "roll_number": "22BDS064",
+    "summary": "In today\u2019s class, Sunil Saumya Sir explained several important concepts about Large Language Models (LLMs) and how they are used. We learned how factors like temperature and top-p influence the way LLMs generate outputs. Sir also introduced us to LangChain models and discussed various types of AI models, including LLMs, chat models, and embedding models, along with the difference between open-source and closed-source models. He covered a detailed comparison of LLMs and chat models based on their purpose, training data, memory, role awareness, and use cases. Finally, we looked into setting up LangChain on VS Code and watched a demonstration of the HuggingFace LLama model."
+  },
+  {
+    "id": "23Aug_Summary_14",
+    "date": "2025-08-23",
+    "student_name": "Srijan Shukla",
+    "roll_number": "22bec018",
+    "summary": "The class introduced LLM model types and uses, including foundation models (universal) and task-specific fine-tuned variants, along with guidance on choosing the right model. We learned how to load models using PyTorch, Hugging Face, tokenizers, pipelines, and prompts. Output control was covered via temperature (low = deterministic, high = creative) and top-p (low = few tokens, high = many tokens). We explored LangChain models: language, embedding, LLMs, and chat models, plus open vs closed source distinctions. Key topics included LLM vs Chat models, LangChain setup (venv, requirements.txt, API keys), and Hugging Face embeddings with cosine similarity for document similarity."
+  },
+  {
+    "id": "23Aug_Summary_15",
+    "date": "2025-08-23",
+    "student_name": "Abhay Tiwari",
+    "roll_number": "AD23B1001",
+    "summary": "In today\u2019s Agentic AI class, we explored different types of LLMs and how frameworks like Hugging Face and LangChain work. We went through the process of setting them up locally, and learned about important parameters like temperature and top_p. The session also covered downloading models, using APIs for embeddings, chat, and other LLM functionalities. We looked at how these models work under the hood and got introduced to some specific examples, including TinyLlama and a few others. It was a very practical and informative class."
+  },
+  {
+    "id": "23Aug_Summary_16",
+    "date": "2025-08-23",
+    "student_name": "Priyansh Agarwal",
+    "roll_number": "AD23B1042",
+    "summary": "We began with a quick revision of the concepts covered in the previous class, followed by a discussion on controlling the output of AI models. In this, we explored the impact of temperature and top-p sampling on model behavior.\nNext, we moved on to the types of AI models along with relevant examples, and then compared LLMs (Large Language Models) with chat models to highlight their differences.\nFinally, we engaged in some hands-on practice in VS Code, starting with the LangChain setup and moving on to document embeddings and Similarity."
+  },
+  {
+    "id": "23Aug_Summary_17",
+    "date": "2025-08-23",
+    "student_name": "Lanka Sree Lalith Karthik",
+    "roll_number": "CS23B1042",
+    "summary": "We saw how modifying parameters like temperature and top-p of an LLM affects the output and how we can control it. We then moved onto different types of AI Models including LLMs, Chat Models, and Embedding models, the differences between them and also where each of them are used. We then went onto langchain and the demo of the above types of models."
+  },
+  {
+    "id": "23Aug_Summary_18",
+    "date": "2025-08-23",
+    "student_name": "B.Vasudevareddy",
+    "roll_number": "AD23B1013",
+    "summary": "Today we learned about LLM model types and their uses. We saw how to pick a text generation model and the steps to load it. you explained how to control model output using temperature and top_p, and how both change the response. We also studied types of AI of language models and open sources and closed sources ,models with their inputs and outputs, and the difference between LLM and chat models. Then we learned about LangChain models, their setup, and using Hugging Face with them."
+  },
+  {
+    "id": "23Aug_Summary_19",
+    "date": "2025-08-23",
+    "student_name": "Swastik R",
+    "roll_number": "CS23B1075",
+    "summary": "Today we learnt about Chat Models for generating text and Embedding Models for semantic understanding. we can control generation with parameters like temperature and top_p to manage creativity. Practically, we use libraries like Hugging Face to access open-source models (e.g., TinyLlama) and frameworks like LangChain to build applications by connecting these components together and also learnt about document similarity using embeddings"
+  },
+  {
+    "id": "23Aug_Summary_20",
+    "date": "2025-08-23",
+    "student_name": "AKSHAY KAGANA",
+    "roll_number": "Cs22b1028",
+    "summary": "Working with text-generative Large Language Models (LLMs) requires prompt engineering.  It entails creating efficient cues, such as statements, instructions, or questions, to direct the model to generate the intended answers.  In addition to producing text, quick engineering aids in the assessment of model outputs and the creation of safety precautions or mitigation techniques.  It is an iterative process, therefore experimentation and optimization are important.  Crucially, context and objectives determine how successful a prompt is; there is no one \"perfect\" prompt.  Language models and embedding models are the two main categories into which LangChain's models fall.  Language models, such as LLMs and Chat Models, facilitate sophisticated text-generation and conversational activities that are crucial for AI applications."
+  },
+  {
+    "id": "23Aug_Summary_21",
+    "date": "2025-08-23",
+    "student_name": "Manish Gowda",
+    "roll_number": "Cs22b1034",
+    "summary": "We studied how to select models from many options, including base models trained for special tasks. We learned the steps to load a text generation model and how to control its output using parameters like temperature, which makes results more creative by allowing rare words, and top_p, which sets how many word choices are considered. We also explored LangChain models, learned about different AI models such as language models and embedding models, compared open-source and closed-source models, and understood how to set up and follow a basic tutorial in LangChain."
+  },
+  {
+    "id": "23Aug_Summary_22",
+    "date": "2025-08-23",
+    "student_name": "Suhaas S ",
+    "roll_number": "22bds056",
+    "summary": "I learned how temperature and top-p affect AI model outputs, balancing creativity and control. We explored differences between LLMs and chat models, along with open vs closed-source AI. The types of AI models were discussed in detail. We were introduced to Langchain basics and implemented chatbots using OpenAI, Gemini, and Hugging Face. The hands-on session helped solidify concepts and gave practical exposure to using Langchain with various APIs. It was an insightful session bridging theory with real-world AI applications."
+  },
+  {
+    "id": "23Aug_Summary_23",
+    "date": "2025-08-23",
+    "student_name": "Nayan kumar biradar",
+    "roll_number": "22bcs075",
+    "summary": "Key parameters for model control include top_p and temperature. Models are broadly categorized into language models and embedding models. Language models split further into LLMs and chat models, while embedding models are applied in semantic search, retrieval-augmented generation (RAG), and clustering. Models also differ as open-source versus closed-source. A distinction exists between LLMs (general purpose) and chat models (conversationally fine-tuned). Setting up LangChain involves creating a virtual environment and installing necessary packages. Demonstrations include gpt-3.5-turbo-instruct, ChatOpenAI, Anthropic\u2019s Chat, Claude-Sonnet, and Gemini-1.5 Pro, showcasing varied approaches to modern AI workflows and applications."
+  },
+  {
+    "id": "23Aug_Summary_24",
+    "date": "2025-08-23",
+    "student_name": "K V Jaya Harsha",
+    "roll_number": "CS23B1034",
+    "summary": "Today I have learned about top-p (nucleus) sampling and temperature, two key parameters influencing how AI models generate diverse or creative responses. I explored different types of AI models, including Language Models (LLMs), Chat Models, and Embedding Models, while also comparing open-source vs. closed-source approaches. I understood the differences between LLMs and Chat Models and practiced using LLMs through OpenAI, ChatOpenAI, and Hugging Face (Tiny-LLaMA). Additionally, I studied embeddings and their role in document similarity search for semantic retrieval. Finally, I learned about lambda expressions, which enable concise function definitions in programming."
+  },
+  {
+    "id": "23Aug_Summary_25",
+    "date": "2025-08-23",
+    "student_name": "Sejal Shah",
+    "roll_number": "AD23B1026",
+    "summary": "we learned about types of LLM models, including foundation models trained on a range of tasks, and the concept of a universal model, though no true universal model exists. We discussed loading models with Hugging Face and controlling outputs using parameters like temperature and top-p, which influence randomness and probability in text generation. I understood how chat models differ from general LLMs, and how embedding models are used for semantic search and similarity tasks. We also covered open-source versus closed-source models, with examples like Hugging Face, Llama, Open AI, and Anthropic, along with Lang Chain setup in VS code. There we worked on different statement \"capital of India is ____\"  and also changed it's model parameter like temperature and got simple \"new Delhi\", after model parameter change we get more creative and detailed answer for same statement. Given some document, we learned about semantic search , similarity value."
+  },
+  {
+    "id": "23Aug_Summary_26",
+    "date": "2025-08-23",
+    "student_name": "Nirbhay Gupta",
+    "roll_number": "23bec032",
+    "summary": "Today\u2019s class was all about understanding how AI models like LLMs work in real life. We explored how temperature and top-p control creativity in responses, the difference between chat models and standard models, and why some are open source while others are closed source . We also learned on embedding models, which help machines understand meaning and context."
+  },
+  {
+    "id": "23Aug_Summary_27",
+    "date": "2025-08-23",
+    "student_name": "Suryansh Ayush",
+    "roll_number": "22BDS057",
+    "summary": "Language models are a core component of generative AI. They are divided into two main categories: Large Language Models (LLMs) and Chat Models. LLMs, like GPT-3, are trained on massive datasets for text completion and knowledge generation. They are limited in memory and context and are used for content generation and summarization. In contrast, Chat Models, such as ChatGPT and Gemini, are fine-tuned for dialogue and are designed to retain conversational history.\n\nA separate class, Embedding Models, generates numerical representations of text for use in semantic search and clustering. The behavior of these models can be controlled by parameters like Temperature and Top-p. Temperature adjusts the randomness and creativity of the output, while Top-p controls how many tokens are considered based on their cumulative probability. Setting up a project to use these models requires creating a virtual environment and installing the necessary dependencies."
+  },
+  {
+    "id": "23Aug_Summary_28",
+    "date": "2025-08-23",
+    "student_name": "Krishu Patel ",
+    "roll_number": "Cs22b1032",
+    "summary": "We explored the process of selecting models from a diverse set, including foundational models designed for particular tasks. We also learned how to load a text generation model and adjust its behavior using parameters such as temperature and top_p. A higher temperature increases creativity by allowing less common words, while top_p limits the pool of tokens under consideration. In addition, we studied LangChain models, examined different categories of AI models like language and embedding models, compared open-source with closed-source options, and went through the setup along with a basic LangChain tutorial."
+  },
+  {
+    "id": "23Aug_Summary_29",
+    "date": "2025-08-23",
+    "student_name": "Ritik Kumar Shahi ",
+    "roll_number": "23bcs110",
+    "summary": "I learned about model output parameters such as temperature and top-p sampling. Temperature controls the randomness of text generation: a low temperature produces more deterministic and focused responses, while a high temperature creates diverse and creative outputs. Top-p sampling, on the other hand, determines how many tokens are considered based on cumulative probability: low p restricts choices to fewer tokens, while high p allows almost all tokens. I also explored LangChain models, which include language models (LLMs and chat models) and embedding models. Some models are open-source and free, while closed-source ones require API keys and paid usage."
+  },
+  {
+    "id": "23Aug_Summary_30",
+    "date": "2025-08-23",
+    "student_name": "Sankeerth ",
+    "roll_number": "22bec015 ",
+    "summary": "Language models (LLMs and chat models) and embedding models are two types of AI models. LLMs are good at completing text and remembering information from big collections of text. Chat models, on the other hand, are better at conversation, reasoning, and interactions that last more than one turn. Embedding models make vector representations for clustering, semantic search, similarity, and retrieval. You can get models that are open source (like HuggingFace and LLaMA) or closed source (like OpenAI, Google, and Anthropic). Setting up LangChain means making a virtual environment, installing the necessary packages, and running demos with models like GPT-3.5-turbo-instruct, ChatOpenAI, Claude, and Gemini to show how they can be used for things like making content and helping customers."
+  },
+  {
+    "id": "23Aug_Summary_31",
+    "date": "2025-08-23",
+    "student_name": "Kartik Amit Desai",
+    "roll_number": "CS23B1019",
+    "summary": "Controlling the Model Output using parameters such as parameters like temperature, top_p, and how combining both the model can be creative or focused based on the value. Types of Langchain models, and some basic syntax to run langchain in your local IDE, as well as examples of various LLMs, Chat Models and Embedding Models, closed source(OpenAI) and open source both(Huggingface)."
+  },
+  {
+    "id": "23Aug_Summary_32",
+    "date": "2025-08-23",
+    "student_name": "Mouli Ghosh",
+    "roll_number": "CS23B1048",
+    "summary": "Foundation model- broad range, LLM model text specific. Parameters like temperature (controls randomness) and top_p (nucleus sampling) help control model output. Low temp and high top_p gives a more diverse answer. Embedding models: generate vectors which have semantic meaning. Chat model vs LLMs, LangChain Setup, using Open ai API. open source models and closed source models. Use case of embedding model: cosine similarity, RAG."
+  },
+  {
+    "id": "23Aug_Summary_33",
+    "date": "2025-08-23",
+    "student_name": "Shamanth Rao ",
+    "roll_number": "23bec049 ",
+    "summary": "In this class, we dived into the world of LLMs and how they power today\u2019s AI. We learned how temperature and top-p tweak a model\u2019s creativity, explored the role of chat models in conversations, and compared open-source flexibility with closed-source control. Finally, we looked at embedding models, which act like the \u201cbrain maps\u201d that let AI understand meaning and context."
+  },
+  {
+    "id": "23Aug_Summary_34",
+    "date": "2025-08-23",
+    "student_name": "Naumisharanya Tirth",
+    "roll_number": "CS23B1050",
+    "summary": "Foundation Model\n- massive, broad, diverse datasets (text, images, code, etc.) in a self-supervised way.\n- adapted (fine-tuned, prompted, or specialized) for many downstream tasks.\n\nUniversal Model \n- like AGI (handle everything directly (multimodal, multitask, multilingual).)\n\n\nLoading a model \nS1: Import lib\nS2: Load Model\nS3: Load Tokenizer\nS4: Create Pipeline\nS5: prompt template and insertion\n\nControlling\n1. temperature \n- controls randomness and creativity (usually 0-2)\n- low temp picks mostly likely one\n- high temp allows less probable tokens\n- At T=0, model produces same output every time\n\n2. Top-p \n- controls how token a considered after cumulative prob\n- for e.g. 0.80, collect all tokens whose cum prob are considered for sampling (rest are left)\n- low p picks most likely\n- high p more diverse \n\n\nModel \n- lang \n\t- LLMs text completion\n\t- Chat Q/A\n- Embedding: semantic search, RAG\n\ncosine similarity: takes 2d array"
+  },
+  {
+    "id": "23Aug_Summary_35",
+    "date": "2025-08-23",
+    "student_name": "Chidvilasini Sridharala",
+    "roll_number": "CS22B1056",
+    "summary": "Today\u2019s class started with recap of previous class involving prompt engineering, starting from basic prompts to advanced techniques like chaining, chain-of-thought, self-consistency, and tree-of-thoughts. We also learned about in-context learning methods and output verification strategies to make LLM responses more accurate and reliable.\nThen started of with the definition of foundational models and universal models along with fine tuning models to make them work for specific tasks.\nThen loading of text generation model\ncontaining steps like import libraries, load model, tokenizer, creating pipeline, applying prompt template and generating text.\nThen we discussed about Controlling model output other than just the prompting like temperature and prompting which each controls randomness and nucleus sampling respectively based on these parameters we can expect different variations in the output. \nThen we have arrived at the Lang chain which has various models like lang models, embedding models and the Lang models have LLMs and chat models.\nThen we explored few differences between LLMs and Chat Models.\nAfter that we have seen few demonstrations of Basic environment setup and implementation of different models like chat models, embedding models and language models performing different tasks."
+  },
+  {
+    "id": "23Aug_Summary_36",
+    "date": "2025-08-23",
+    "student_name": "Pachabhatla Dhanush",
+    "roll_number": "cs23b1053",
+    "summary": "We saw how we can control model output beyond just prompts using the model_pipeline function, which takes two key parameters \u2013 temp and top_p. In top_p, after sorting probabilities in descending order, it adds them until the cumulative sum reaches the set value and ignores the rest. A high temp value makes outputs more creative by sampling from less probable words, while temp = 0 gives deterministic results every time. Then we explored model types \u2013 embedding models and text models, where text models include LLMs and chat models. Finally, we set up a project in VS Code, used API keys of (llms, chat, embedding ) models, saw responses, and applied cosine similarity with Hugging Face embeddings which is mostly used in RAG."
+  },
+  {
+    "id": "23Aug_Summary_37",
+    "date": "2025-08-23",
+    "student_name": "Hemant Parte ",
+    "roll_number": "AD23B1022",
+    "summary": "Text generation models include foundation, fine-tuned, and universal models. Loading involves: importing libraries, loading model and tokenizer, creating pipelines, applying prompt templates, and generating text. Output control uses parameters: temperature (randomness\u2014low for predictable, high for diverse) and top\\_p (nucleus sampling\u2014low for fewer tokens, high for broader options). LLMs assign probabilities to tokens. LangChain integrates models for applications. AI models include language models (LLMs, chat models) and embedding models. They may be open or closed source. For setup, create a Python virtual environment to manage dependencies, ensuring clean isolation for building and experimenting with text generation tasks."
+  },
+  {
+    "id": "23Aug_Summary_38",
+    "date": "2025-08-23",
+    "student_name": "SENTHIL KUMARAN SRINIVASAN",
+    "roll_number": "24PHDDI06",
+    "summary": "The lecture introduced AI model types\u2014LLMs, chat, and embedding models\u2014along with open vs closed-source ecosystems. It covered validation through LLM rule-checking, and parameters like prompt, temperature, and top-p for response control. Finally, LangChain was explained for workflow orchestration, followed by a live demo"
+  },
+  {
+    "id": "23Aug_Summary_39",
+    "date": "2025-08-23",
+    "student_name": "Jashwanth Guguloth",
+    "roll_number": "AD23B1020",
+    "summary": "Today we learned about how text generation works and the different ways to control outputs. We discussed temperature and top-p, which decide how random or focused the answers are. Then we went through how to pick the right text generation model, starting from smaller ones like Phi-3 mini. We also saw the difference between LLMs and chat models, their inputs, outputs, and use cases. Lastly, we got an introduction to LangChain, how to set it up, and how it connects with models and embeddings."
+  },
+  {
+    "id": "23Aug_Summary_40",
+    "date": "2025-08-23",
+    "student_name": "Deva Anand M",
+    "roll_number": "CS23B1020",
+    "summary": "Foundation models\n\nUniversal models\n\nTemperature to increase randomness(to be creative)\n\nTop_p is like taking consideration of all tokens which fall in the cumulative range of probabilities\n\nLangchain model-LLM(next token prediction), chat model(LLM trained on dialog\n), embedding model\n\n\nHands\u00a0on\u00a0LLM\u00a0demo"
+  },
+  {
+    "id": "23Aug_Summary_41",
+    "date": "2025-08-23",
+    "student_name": "Atharva Satish Attarde ",
+    "roll_number": "22bcs021",
+    "summary": "In tree of thoughts consensus is taken at each level. Loading model using hugging face consist of Import libraries, load model, load tokenizer, create pipeline, apply prompt template, generate text. \nTemperature controls randomness of generation. Top_p restricts choice to top p probability mass. At higher temperatures probability distributions gets flattened. In langchain we can use language model, an embedding models . Language model are either LLM or chat model . Llms are done with single level training where as chat models are also fine tuned on dialogue datasets."
+  },
+  {
+    "id": "23Aug_Summary_42",
+    "date": "2025-08-23",
+    "student_name": "Bada Poojitha",
+    "roll_number": "CS23B1012",
+    "summary": "Model Control\nAI model behavior is influenced mainly by two parameters: temperature and top-p.\nThese help balance between accuracy and creativity of outputs.\nTemperature:\nControls randomness in output.\nLow temperature (0\u20130.3): More deterministic, same prompt \u2192 similar response. Best for factual tasks.\nHigh temperature (0.7\u20131): More diverse and creative responses, useful for brainstorming.\nTop-p (Nucleus Sampling):\nDefines how much probability mass is considered when picking next tokens.\nLow top-p: Narrow choices, focused results.\nHigh top-p: Wider range of tokens, more variety.\nWorks best when tuned together with temperature.\nLangChain Models:\nTwo main categories: Language Models (LLMs/Chat Models) and Embedding Models.\nLLMs handle completion; Chat models manage dialogue with context memory; Embeddings convert text into numeric vectors.\nAI Model Types:\nLLMs: Generate text completions.\nChat Models: Maintain roles (system, user, assistant) and conversation history.\nEmbedding Models: Create dense numerical vectors for similarity search or semantic understanding.\nModels can be open-source (transparent, customizable) or closed-source (powerful but restricted).\nModel Input/Output\nInput is usually a prompt.\n\nOutput differs:\nLLM \u2192 raw text,\nChat model \u2192 structured conversation,\nEmbedding model \u2192 vector representation.\nLLMs vs Chat Models\nLLMs: good for single-turn tasks.\nChat models: better for multi-turn conversations, reasoning, and instruction-following.\nLangChain Setup:\nCreate a new project folder.\nSet up a virtual environment for isolation.\nInstall required dependencies (e.g., langchain, openai).\nVerify installation before starting development."
+  },
+  {
+    "id": "23Aug_Summary_43",
+    "date": "2025-08-23",
+    "student_name": "Lohith Kumar",
+    "roll_number": "Ad23b1040",
+    "summary": "Selecting a text generation model begins with choosing a foundation model, such as LLaMA, Falcon, Mistral, or StableLM, pretrained on extensive datasets. Since many fine-tuned variants target specific tasks, selecting the right option can be challenging. A practical approach is starting with a smaller foundation model like Phi-3-mini (3.8B parameters), which runs efficiently on devices with up to 8GB of VRAM. Setting up involves importing libraries, downloading the model, and initializing a tokenizer to handle tokens and templates. Once configured, a pipeline is created, prompt templates are applied, and the model generates text based on structured prompts."
+  },
+  {
+    "id": "23Aug_Summary_44",
+    "date": "2025-08-23",
+    "student_name": "Sunkara Jaswanth Chowdary ",
+    "roll_number": "CS23B1073",
+    "summary": "Prompt engineering is the process of designing effective instructions  for Large Language Models to generate useful responses. It is important because it helps guide models toward accurate and meaningful results. Besides generating text, prompt engineering also involves evaluating model outputs, adding safety measures, and improving reliability. This is not a one-time process but an iterative cycle of testing and refining. Different models exist, such as Language Models (LLMs and Chat Models) and Embedding Models. Choosing the right text-generation model can be challenging, so it is better to start small, for example with models like Phi-3-mini. Effective prompting depends on context and goals."
+  },
+  {
+    "id": "23Aug_Summary_45",
+    "date": "2025-08-23",
+    "student_name": "mokshagna",
+    "roll_number": "23bcs056",
+    "summary": "The meeting covered an in-depth overview of prompt engineering, including basic to advanced techniques, chain of thought prompting, and output validation methods. The instructor introduced various large language model (LLM) types such as foundational models, chat models, and embedding models, explaining their uses, differences, and how to select and implement them using tools like LangChain and Hugging Face. Practical guidance on setting up the development environment, loading models, controlling output parameters (temperature and top-p), and performing semantic search with embedding models was demonstrated, with emphasis on open-source versus closed-source models."
+  },
+  {
+    "id": "23Aug_Summary_46",
+    "date": "2025-08-23",
+    "student_name": "V Shanmukha Sai ",
+    "roll_number": "22bcs135 ",
+    "summary": "We can control how creative and predictable their output is using parameters like top_p and temperature. A high temperature or top_p makes the output more random and creative, perfect for brainstorming. A low temperature or top_p, on the other hand, results in more conservative and predictable responses, ideal for factual tasks. Models are categorized into language models and embedding models. Language models are classified as\u00a0 LLMs and chat models, which are used for generating text and having conversations.Embedding models are different, they're all about understanding meaning, useful for tasks like semantic search and RAG. We can do\u00a0 lang-chain setup through a virtual environment, Installation of Packages, etc. There was a demo of different models such as gpt-3.5-turbo-instruct, , claude-sonnet, gemini-1.5pro, hugging face-tiny LLaMa."
+  },
+  {
+    "id": "23Aug_Summary_47",
+    "date": "2025-08-23",
+    "student_name": "Hitik Adwani",
+    "roll_number": "22BDS029",
+    "summary": "Top-p and Temperature are parameters controlling randomness in model generation\u2014higher values increase diversity. Models are classified as Language Models (for generation) and Embedding Models (for search, RAG, clustering). Language Models split into LLMs (text completion, knowledge) and Chat Models (dialogue, multi-turn reasoning). Embedding Models focus on semantic similarity. Models can be closed or open source. LLMs produce plain responses; chat models are role- and context-aware. LangChain setup involves creating a virtual environment and installing required packages. Demo models include GPT-3.5-turbo-instruct, ChatOpenAI, Claude-Sonnet, and Gemini-1.5 Pro."
+  },
+  {
+    "id": "23Aug_Summary_48",
+    "date": "2025-08-23",
+    "student_name": "Amod Adarsh ",
+    "roll_number": "cs23b1005 ",
+    "summary": "In today's class we learnt about:\nTypes of models(Foundation, Universal)\nmore details on Temperature and Top_p\nTemperature sets randomness and top_p selects the smallest set of tokens where probabilities sum to p\nEmbedding models\nLLM models and chat models\nLengchain setup using different Open source and closed source LLM and Chat models like OpenAI, Hugging face (free and primarily used for today's class)"
+  },
+  {
+    "id": "23Aug_Summary_49",
+    "date": "2025-08-23",
+    "student_name": "Nikhil Nagar",
+    "roll_number": "ad23b1035",
+    "summary": "LLM models are of different types and uses. Foundation models are trained for a range of tasks, while universal foundation models can do every type of task. A foundation model can also be fine-tuned for a specific task. Implementation steps include import library, load model, load tokenizer, create pipeline, and apply prompt template. Model output is controlled by parameters like temperature (randomness or creativity) and top-p (sampling based on cumulative probability). LangChain models include language models (LLM for text completion and chat models for dialog) and embedding models for vector representation and similarity search."
+  },
+  {
+    "id": "23Aug_Summary_50",
+    "date": "2025-08-23",
+    "student_name": "Manish B. Gaikwad",
+    "roll_number": "cs22b1025",
+    "summary": "In todays Agentic AI class, we dug into advanced deployment strategies for LLMs. In this regard, the lecture began with the ensemble and tree-of-thought methods to enhance reasoning by generating several different responses, hence encouraging disagreement among model experts. It highlighted methods of how good prompting and output verification can control LLM results and how constraining token selection allows for focused responses in sentiment analysis and similar tasks.\n\nThe far-reaching view into which model falls in which category- foundation, universal, or fine-tuned-guided the selection process with APIs from Hugging Face, OpenAI, Anthropic, and Gemini. Output parameters such as temperature and top-p were explained in detail, describing how they modulate the randomness and diversity of responses. The lecture also articulated the distinctions between LLMs trained to do general prediction, chat models fine-tuned for dialogue, and embedding models whereby semantic search and retrieval are crucial.\n\nWe considered open versus closed source models considering their accessibility and performing continuously better with time. The coding session set up the environment, pitched for requisites management, and called the model."
+  },
+  {
+    "id": "23Aug_Summary_51",
+    "date": "2025-08-23",
+    "student_name": "Palshini B Limbani ",
+    "roll_number": "24MTRCS02",
+    "summary": "Text generation model: fine tuned varients of foundation model are present in thousands and available in each specialized for different tasks, how to use right model, if we have identified which model then how to use it,  how we load model is 1. Load libraries here we should know few basic libraries are hugging face , open AI etc, 2. Loading model, 3. Load tokens, 4. creating pipeline, 5. Apply prompt template \nKey parameters of control model o/p 2 are imp 1 . Temperature: this is used to control randomness.\n2. Top-p : it restricts choice of tokens to top probability masa, nuclear sampling, LLM assigns probability to each token at every step generated, nuclear sampling controls how many tokens are considered based on cumulative probability,selects from smallest set of tokens whose probabilities sum to p, low p, high p, it works well when combined with temperature,\nLang chain model, contains language model and embedding model \nLanguage model contains LLM's model and chat model\nThese are AI models, foundation of Generative AI\n Embedded models : genrate vector, representation of text, \nWe saw open source and closed source model\nOpen source are: hughingface, LLMs etc and closed source model : openAI, google\nLLM's vs chat models then we saw how we set up lang chain\nCreating virtual environments, installing requirements and then demo on open source, closed source in all LLMs,chat model, embedded model demo , closed source are restricted."
+  },
+  {
+    "id": "23Aug_Summary_52",
+    "date": "2025-08-23",
+    "student_name": "Akash Nayak ",
+    "roll_number": "22BDS003 ",
+    "summary": "- top_ p \n- temperature \n- models are classified as language models and embedding models\n- language models futher classified as llms and chat models.\n- embedding models - used for semantics search, rag, clustering\n- closed source v/s open source \n- llms v/s chat models\n- langchain Setup -set up virtual environment, install Packages\n- demos: gpt-3.5-turbo-instruct, chatopenai, chat anthropic, claude-sonnet, gemini-1.5pro"
+  },
+  {
+    "id": "23Aug_Summary_53",
+    "date": "2025-08-23",
+    "student_name": "Ankit Kushwaha ",
+    "roll_number": "23BDS008",
+    "summary": "Today I learnt about Model controlling output parameters like temperature and top-p sampling , temperature controlls randomness of text generation whereas top p sampling controlls how many tokens are considered based on cumulative probability.\nLow temperature leads to deterministic output and high temperature leads to more diverse and creative response \nWhereas low p consider very few tokens and high p considers almost all tokens .\n\nAlso learnt about langchain models which are divided into  language model and embedding models , further language models divided into LLMs and Chat models.\n\nAnd these some models are open source which are publicable available and free of use and some are closed source which are not free of use we can use them via Api keys and we have to pay for them to use ."
+  },
+  {
+    "id": "23Aug_Summary_54",
+    "date": "2025-08-23",
+    "student_name": "Bongu Ashish",
+    "roll_number": "23bds014",
+    "summary": "Text generation models do next token prediction. And it undergo different steps like importing libraries, loading model & tokenizer, creating pipeline and applying prompt template. And the output is effected by different factors like Temperature and Top p.\nLike (at higher Temperature, the distribution show randomness). These models are divided into language models and embedding models. And Language models are sub divided into Llms which are trained on large datasets and Chat models which are finetuned for specific purpose. Huggingface provides some open source llms to train or api access."
+  },
+  {
+    "id": "23Aug_Summary_55",
+    "date": "2025-08-23",
+    "student_name": "Manas Deshmukh",
+    "roll_number": "23bec025",
+    "summary": "In this class, we dived into the world of LLMs and how they power today\u2019s AI. We learned how temperature and top-p tweak a model\u2019s creativity, explored the role of chat models in conversations, and compared open-source flexibility with closed-source control. Finally, we looked at embedding models, which act like the \u201cbrain maps\u201d that let AI understand meaning and context."
+  },
+  {
+    "id": "23Aug_Summary_56",
+    "date": "2025-08-23",
+    "student_name": "PRIYAKRITH P S",
+    "roll_number": "AD23B1041",
+    "summary": "Today Sir talked about the the two examples of Temperature and top_p parameters, how they impact the output. The major topic of discussion today was the three types of model: ChatModel, EmbeddingModel, and LLMs. We also saw the hands on session where Sir demonstrated different tasks like embedding generation, text generation using huggingface models. We also saw the difference between Hugging face Pipeline and Huggingface Endpoint."
+  },
+  {
+    "id": "23Aug_Summary_57",
+    "date": "2025-08-23",
+    "student_name": "ANNEM VENKATA KISHAN KUMAR REDDY",
+    "roll_number": "22BCS013",
+    "summary": "1 top_ p  \n2 temperature -which means creativity\n3  models can be classified as language models and \nembedding models \n4 language models can be further classified as llms and chat models \n5 embedding models - used for semantics search, rag, clustering\n6 closed source v/s open source \n7Hugginf face how models are imported\n8 llms v/s chat models\n9 langchain Setup - set up virtual environment, install Packages\n10 demos: gpt-3.5-turbo-instruct, chatopenai, chat anthropic, claude-sonnet, gemini-1.5pro"
+  },
+  {
+    "id": "23Aug_Summary_58",
+    "date": "2025-08-23",
+    "student_name": "Soham Tanaji Umbare",
+    "roll_number": "CS23B1068",
+    "summary": "We explored foundation models (model trained on various tasks) and its finetuned versions. Discussed Loading of models (import Library, load models & tokenizer, create pipline, apply prompts) and increasing temperature increases the randomnes of generation also top p can be used to control the randomness. In top p - take all top tokens whose cumulative probabilty adds up to 'p'. Covered embedding models (for embeddings) and language models (LLMs, chat), both open and closed source. Implemented LangChain for LLMs and chat-models on VS Code, checked Hugging Face for open source models, and lastly explored embedding models with cosine similarity code."
+  },
+  {
+    "id": "23Aug_Summary_59",
+    "date": "2025-08-23",
+    "student_name": "Manvi Singh",
+    "roll_number": "AD23B1029",
+    "summary": "The session covered LLM model types, starting with the importance of choosing the appropriate text generation model. It went over foundation models such as Llama, StableLM, Falcon, Llama2, Mistral, from which many other models were trained. Controlling model output using model parameters was also covered, such as the effect of temperature on responses, or top-p (nucleus sampling), which utilizes cumulative probability to form and select tokens. A python demonstration of the Langchain and Embedding model for document similarity were also given."
+  },
+  {
+    "id": "23Aug_Summary_60",
+    "date": "2025-08-23",
+    "student_name": "Saksham Kamble",
+    "roll_number": "23bcs063",
+    "summary": "Today we learned to control AI model output using parameters like temperature and top_p. A low temperature makes the output more predictable, while a high temperature encourages more diverse and creative responses by allowing less likely words. This works because LLMs assign probabilities to each potential next word. I also learned that LangChain categorizes models into Language Models (LLMs, Chat Models) and Embedding Models. then we tried some models and saw how it actually worked with the demo."
+  },
+  {
+    "id": "23Aug_Summary_61",
+    "date": "2025-08-23",
+    "student_name": "Vadde Sowmya",
+    "roll_number": "CS23B1077",
+    "summary": "Model Control \u2013 Output depends on parameters like temperature (randomness) and top-p (nucleus sampling).\n\nTemperature \u2013 Low = deterministic; High = diverse/creative.\n\nTop-p \u2013 Low = focused tokens; High = broad, varied tokens.\n\nAI Model Types \u2013\n\nLLMs \u2192 text completion, knowledge recall.\n\nChat Models \u2192 reasoning, dialogue, assistants.\n\nEmbedding Models \u2192 vector search, clustering.\n\nLLMs vs Chat Models \u2013 Chat models retain context, role-based, and are better for conversations.\n\nLangChain Setup \u2013 Create project \u2192 virtual environment \u2192 install dependencies \u2192 verify installation.\nTo use these models we use import dotenv for api generation and we don't need it when we install the model then we need pipelines to extract information and there will be no disturbance of servers."
+  },
+  {
+    "id": "23Aug_Summary_62",
+    "date": "2025-08-23",
+    "student_name": "Vardhaman Royals GR ",
+    "roll_number": "AD23B1059",
+    "summary": "It uses a HuggingFace model called sentence-transformers/all-MiniLM to change text into numerical values called embeddings which represent the meaning of the text. There is also an option to use OpenAI embeddings but it is commented out\n\nAfter creating embeddings for the list of documents and the query like tell me about bumrah the code uses cosine similarity from the sklearn library to compare them. This helps find which document is most closely related to the query based on meaning not just exact words."
+  },
+  {
+    "id": "23Aug_Summary_63",
+    "date": "2025-08-23",
+    "student_name": "Ashutosh Dongre",
+    "roll_number": "22BCS020",
+    "summary": "LLM model types and its uses.\nLoading text Generation model - 1. Import libraries, 2. Load tokenizer, 3. Create pipeline,  4. Apply prompt template, 5 generate text\nTemperature- controls randomness\nTop p sampling - nucleus sampling.\nLanguage models:\n1.LLM's : earlier famous, massive text data, text Generation.\n2. Chat models: Finetuned with dialogue  , human alignment.\nEmbedding model: Generate vector representation  of text used for semantic search, clustering."
+  },
+  {
+    "id": "23Aug_Summary_64",
+    "date": "2025-08-23",
+    "student_name": "SUDARSHAN A",
+    "roll_number": "CS23B1072",
+    "summary": "Today we discussed how temperature and top-p control the creativity and focus of LLM outputs. We also compared open-source vs closed-source models and then moved into LangChain models\u2014LLMs for completion and chat models fine-tuned for dialogue\u2014along with installation. We were introduced to LLaMA, Hugging Face, OpenAI, Google, and Anthropic, explored HuggingFace tools like Endpoint, Pipeline, and Embeddings (including OpenAI and HuggingFace embeddings), and concluded with basic introductory coding in LangChain."
+  },
+  {
+    "id": "23Aug_Summary_65",
+    "date": "2025-08-23",
+    "student_name": "Deependra Kumar Singh",
+    "roll_number": "23BCS039",
+    "summary": "The lecture on  LLM Model Types and Uses explained text generation models, beginning with foundational LLMs and fine-tuned variants. Steps to load a model include importing libraries, loading the model and tokenizer, creating a pipeline, and applying prompt templates. Output control uses parameters like temperature (low = predictable, high = diverse) and top-p nucleus sampling (low = few tokens, high = broad). The session covered LangChain models\u2014LLMs, chat models, and embedding models\u2014along with open vs. closed-source distinctions. LLMs and chat models differ in purpose, data, memory, and role-awareness. Practical coding with OpenAI, Hugging Face, and embedding models was demonstrated."
+  },
+  {
+    "id": "23Aug_Summary_66",
+    "date": "2025-08-23",
+    "student_name": "Pramod Khatik",
+    "roll_number": "CS22B1040",
+    "summary": "In today\u2019s class, we learned about Embedding Models, LLMs, and ChatModels using LangChain. Embeddings convert text into numerical vectors, allowing us to measure similarity between a query and documents. For example, when we searched \u201cDelhi is the capital of India\u201d, embeddings helped identify the most relevant document using cosine similarity. This concept is widely used in search and recommendation systems.\n\nWe then explored LLMs like GPT models, which can directly generate answers to queries such as \u201cWhat is the capital of India?\u201d. These are powerful for text generation and Q&A tasks. Finally, we studied ChatModels, which are optimized for conversations. Using ChatOpenAI, like writing a short poem on cricket.\n\nOverall, the class gave me a clear understanding of how embeddings help in similarity search, LLMs in content generation, and ChatModels in interactive dialogue systems."
+  },
+  {
+    "id": "23Aug_Summary_67",
+    "date": "2025-08-23",
+    "student_name": "P.charukesh",
+    "roll_number": "AD23B1043",
+    "summary": "foundation models can do range of tasks but not all like universal models. Apart from prompt output can be influenced using model parameters like Temperature - controls randomness at low temperature i.e at T=0 the model produces same o/p but at higher T probability distribution varies and Top_p - sampling when top_p is low it considers very few tokens at high it considers more tokens like cumulative probability. LLMs are trained on large text data (completion, knowledge recall) while Chat models are instruction-tuned, context aware, role-based and used for reasoning + multi-turn interaction. Choosing model depends on size & task .We saw set up of project and implementation in vs code of this models ,api keys and cosine similarity between text and query in embedding."
+  },
+  {
+    "id": "23Aug_Summary_68",
+    "date": "2025-08-23",
+    "student_name": "Jalluri Samtusta ",
+    "roll_number": "22bec021 ",
+    "summary": "From this session, I understood that large language models can be guided better if we frame instructions clearly and add elements like context, persona or tone. I also learned about advanced prompting methods such as chain-of-thought, self-consistency and tree-of-thought, which make the models reason step by step and help in validating outputs. Another important point was how parameters like temperature and top-p can control the randomness and practicality of responses. I got clarity on the differences between LLMs, chat models and embedding models, along with the idea of foundation models versus fine-tuned task-specific ones. I also realized the trade-offs between open-source options like Hugging Face and closed-source ones like OpenAI or Anthropic. The practical part on setting up environments, using LangChain and running models locally or via APIs made me see how simple it actually is to start experimenting. Overall, I felt that fine-tuning or customization is key when we need reliable, task-specific outcomes."
+  },
+  {
+    "id": "23Aug_Summary_69",
+    "date": "2025-08-23",
+    "student_name": "Pavan Kumar",
+    "roll_number": "CS22B1042",
+    "summary": "I learnt about Model selection from a wide range of models. Foundational Models(trained on a specific task). steps in Loading a text generation model. Controlling A model output using Parameters like Temperature (higher value => more diverse responses), top_p(restricts the choice of token to top). \nEffect of Temperature : high temperature allows the less probability token increasing the creativity of the model. \nEffect of top_p : low => very few tokens are considered, high => more tokens are considered. \nLangChain models. Types of AI models Language Models(LLM, chat models), Embedding Models \nOpen Source Models vs Closed Sourse Models.\nLang chain setup. Basic LangChain tutorial. Loading Huggingface models. Loading chatmodels and Embedding Models\nApplication of Embedding Model finding similarity between documents."
+  },
+  {
+    "id": "23Aug_Summary_70",
+    "date": "2025-08-23",
+    "student_name": "Kurapati Soma Venkata Sekhar",
+    "roll_number": "CS23B1040",
+    "summary": "LangChain, Hugging Face, and Constrained Token Selection are tools and ideas used with large language models. LangChain helps connect language models with other tools, memory, and data so they can answer more complex questions in a structured way. Hugging Face is a popular platform that provides many pre-trained models, datasets, and tokenizers, making it easier to build and share AI projects. Constrained Token Selection is a method used during text generation to limit or guide which tokens the model can choose, helping produce more accurate, safe, or controlled outputs. Together, these improve how language models are applied."
+  },
+  {
+    "id": "23Aug_Summary_71",
+    "date": "2025-08-23",
+    "student_name": "Nelabhotla Anand Siva Ram",
+    "roll_number": "CS23B1051",
+    "summary": "The session covered types of AI models: foundation models, task-specific fine-tuned models, LLMs, chat models, and embedding models. Some  differences are  training data, usage, and open vs closed source. Parameters like Temperature and top-p  are used to control output randomness and token selection. Hugging Face offers free, open-source models; OpenAI and others provide paid, closed-source APIs. Practical setup and coding demos showed how to use these models via LangChain. Embedding models enable semantic search, which is foundational for retrieval-augmented generation (RAG)."
+  },
+  {
+    "id": "23Aug_Summary_72",
+    "date": "2025-08-23",
+    "student_name": "Deepak kumar",
+    "roll_number": "AD23B1016",
+    "summary": "we learnt LLM models and their types. choosing a right model say text generation models can be hectic as there are various variants available each with its own perks and limitations.\n\nThen we learned about how the output of our model can be impacted by prompts as well as by parameters such as temperature (randomness in output ),top_p(number of tokens to be considered). To have more diversity / creativity in our output consideration we use high temperature and top_p but it can be less accurate and vice versa.\n\nthen we classified Langchain Models into - i) Language Models(Generation of tokens) , ii)Embedding Models( Input as Vectorized output);\nLAnguage Model is further classified into LLM and Chat Model(dialogue Trained).\n\nThen we tried to get some hands-on LLm, chat models ,embedding model by both OpenSource(HuggingFace) as well as Closed ones'(OpenAI)."
+  },
+  {
+    "id": "23Aug_Summary_73",
+    "date": "2025-08-23",
+    "student_name": "Meghana Kommana",
+    "roll_number": "22bcs054",
+    "summary": "The session covered advanced prompt engineering techniques, including instruction prompts, output indicators, and chain of thought methods for complex tasks. Sunil explained three types of language models: foundational LLMs, task-specific fine-tuned models, and universal models, plus the difference between open-source and closed-source models. He demonstrated how to set up an environment in VS Code, load models from Hugging Face or OpenAI, and explained controlling output using parameters like temperature and top-p, which influence creativity and token selection. The distinction between chat models and LLMs was discussed, focusing on their training data and applications, followed by hands-on examples using embedding models for semantic search in retrieval augmented generation (RAG)."
+  },
+  {
+    "id": "23Aug_Summary_74",
+    "date": "2025-08-23",
+    "student_name": "Manyam Jagadeeswar Reddy ",
+    "roll_number": "23bds033",
+    "summary": "we have learned about LLMs and their applications like chatting, summarizing, and coding. We were introduced to LangChain, which connects multiple LLMs to build real applications. We havecalso seen about k-sampling for controlling creativity and accuracy, and methods to guide LLM responses. In practice, we used LangChain in llms with different models and with open source models present in the Hugging Face and saw how to build Agentic AI systems with API keys from Anthropic, Google, and OpenAI, as well as local models like LLaMA. We also studied embeddings, their role in semantic search, document similarity, and how cosine similarity compares embeddings."
+  },
+  {
+    "id": "23Aug_Summary_75",
+    "date": "2025-08-23",
+    "student_name": "Avishakula Jeevan Kumar ",
+    "roll_number": "CS22B1015",
+    "summary": "In today\u2019s class, we learned about LLM models and their practical usage for text generation. First, we discussed how to choose a suitable text generation model depending on task requirements such as quality, speed, and resource availability. Next, we explored the step-by-step process of loading a text generation model, covering initialization and preparing it for inference. Finally, we studied techniques for controlling the model output, including parameters like temperature, max tokens, and top-k/top-p sampling to fine-tune responses. Overall, the session focused on understanding model selection, loading procedures, and effective control of generated outputs for different applications."
+  },
+  {
+    "id": "23Aug_Summary_76",
+    "date": "2025-08-23",
+    "student_name": "J Ganesh Kumar Reddy",
+    "roll_number": "23BDS024",
+    "summary": "Today in class we learned about different LLM (Large Language Model) types and their uses. How LLMs are applied in text generation tasks such as chat, summarization, and coding. We discussed LangChain models and how they provide practical tools to connect different LLMs for building applications. The concept of k-sampling was explained, showing how it affects the creativity or accuracy of generated text. In practice, the use of the LangChain library was shown with examples. We explored how to use LangChain with Hugging Face and how all LLM models can be combined to make Agentic AI systems. The coding t tutorial was given on building AI agents using API keys from Anthropic, Google, and OpenAI. How to load local models using LangChain liibary with LLaMA or Hugging Face Chat models.We learned about embeddings using embedding oepn ai libary, how to generate them for input, and how they work in semantic search and document similarity. we studied the role of cosine similarity in comparing embeddings."
+  },
+  {
+    "id": "23Aug_Summary_77",
+    "date": "2025-08-23",
+    "student_name": "Nachiket Ganesh Apte",
+    "roll_number": "22BDS041",
+    "summary": "There are different types of LLM Models. Firstly, foundation models which are trained on large amount of variety data. For controlling the model output, we can use the prompt, model parameters like temperature and top p. Temperature - lower, the more deterministic the model, at higher temperatures, the model allows less probable tokens also, hence gets creative. Top p effect - controls how many tokens are considered based on cumulative probability. Low p = very few tokens, high p - almost all tokens. we have chat models (finetuned with dialogue + human alignment), embedding models (generate vector representation of text) and LLMs (General-purpose language models)."
+  },
+  {
+    "id": "23Aug_Summary_78",
+    "date": "2025-08-23",
+    "student_name": "Debojyoti Roy",
+    "roll_number": "CS22B1023",
+    "summary": "In today\u2019s class, I learned key concepts related to working with Large Language Models (LLMs). We discussed output verification with LLMs, where validation techniques ensure generated text is reliable and accurate. I explored how to choose and load a text generation model, along with methods to control its output for better alignment with user needs. The session covered LangChain model selection and setup, helping understand how LangChain acts as a framework to connect LLMs with tools and data sources. We compared open-source vs. closed-source models, highlighting trade-offs in accessibility, cost, and performance. I also learned about different types of AI models and their applications. Finally, we practiced coding exercises to implement these ideas, gaining hands-on exposure to integrating and managing text generation models effectively."
+  },
+  {
+    "id": "23Aug_Summary_79",
+    "date": "2025-08-23",
+    "student_name": "Prachit Deshinge",
+    "roll_number": "22BCS087",
+    "summary": "Today we discussed about the LLM model type and it's uses we saw the defination of foundation model which is for the range of task and the universal model is for everything like AGI. Some steps for the running this model like the import library, load the model, load tokenizer, create a pipeline and applying prompt template. We also saw the control model output like temperature for randomness and top p for sampling in combination both they give great results. Then we saw the langchain models where we saw the LLM, Chat (LLM+ Dialogue dataset) and Embedding (Vector representation of text) and also there practical use (demo). Also talked about the open source and close source models."
+  },
+  {
+    "id": "23Aug_Summary_80",
+    "date": "2025-08-23",
+    "student_name": "G Rohith Yadav",
+    "roll_number": "22BCS041",
+    "summary": "Foundational models like Phi-3, ChatGPT, and Gemini are trained on vast data for multiple tasks. Their output's creativity and focus are controlled by parameters such as temperature and top-p.\nThere are three main types: LLMs for general tasks, Chat Models fine-tuned for dialogue, and Embedding Models that create vector representations for applications like similarity search and RAG. These models are available as either open-source or closed-source. Open-source frameworks like LangChain facilitate the development of applications, such as chat models, using these powerful tools."
+  },
+  {
+    "id": "23Aug_Summary_81",
+    "date": "2025-08-23",
+    "student_name": "Madhu R Koravanavar ",
+    "roll_number": "25phdda01 ",
+    "summary": "Today we learnt about LLM models types and their uses and how to import libraries load models and toakenizer ,lang chain models. Types of AI models , LLMs are earlier famous and less used now which are trained on massive text data.Chat models are fine tuned with dialogue and human alignment. Embedding models generate vector representations. There are open source and closed source models will be available like hugging face ,LLaMA, mistral . We learnt about the implementation of the models."
+  },
+  {
+    "id": "23Aug_Summary_82",
+    "date": "2025-08-23",
+    "student_name": "Gokul Gorthi",
+    "roll_number": "22BDS026",
+    "summary": "Large Language Models (LLMs) are foundation models trained on massive text data, forming the base of modern generative AI. They are mainly of three types: text generation models, which create essays, summaries, or code; chat models, optimized for interactive dialogue and instruction-following; and embedding models, which convert text into high-dimensional vectors for semantic search, clustering, recommendations, and knowledge retrieval.\nLoading a text generation model typically involves five steps: importing libraries, loading the model, loading the tokenizer, creating a pipeline, and generating text. Model outputs can also be controlled with parameters like temperature (randomness vs. focus) and top-p (nucleus sampling for balanced diversity). Lower values of temperature yield precise results, while higher values encourage creativity"
+  },
+  {
+    "id": "23Aug_Summary_83",
+    "date": "2025-08-23",
+    "student_name": "Mudavath srinivas naik",
+    "roll_number": "CS22B1036 ",
+    "summary": "The basics of prompt structure and the way Large Language Models (LLMs) handle inputs were covered in today's lesson.  The framework converts questions into insightful answers by following the steps Input \u2192 LLM Processing \u2192 Output.  We studied Top-p (nucleus sampling), which narrows the options for targeted outputs while a high p considers more tokens, yielding varied and imaginative results.  In a similar vein, the temperature parameter influences randomness; low values produce predictable results, while high levels produce greater variability.  Models \u2192 Language Models (LLMs and Chat Models) \u2192 Embedding Models were covered in a LangChain model flow chart.  In order to illustrate semantic retrieval, we first compared LLMs with Chat Models, then we set up LangChain in VSD, developed models, and ran a document similarity run."
+  },
+  {
+    "id": "23Aug_Summary_84",
+    "date": "2025-08-23",
+    "student_name": "Aditya Raj",
+    "roll_number": "22BDS002",
+    "summary": "Settings like top-p and temperature influence the way models generate text, shaping randomness and diversity in responses. Models are broadly categorized into language models and embedding models. Language models are further divided into LLMs and chat models, while embedding models are mainly applied to semantic search, RAG, and clustering tasks. Another distinction is between open-source and closed-source models, highlighting trade-offs in accessibility and flexibility. Differences between LLMs and chat models were also discussed. LangChain was introduced with setup steps involving a virtual environment and package installation. Finally, demos showcased GPT-3.5-Turbo-Instruct, Anthropic Claude, and Gemini-1.5 Pro in action."
+  },
+  {
+    "id": "23Aug_Summary_85",
+    "date": "2025-08-23",
+    "student_name": "Amritanshu Aditya",
+    "roll_number": "23BCS013",
+    "summary": "Today we learnt about LLM Types and its uses. We saw Foundation models vs LLMs. We can control the model output other than prompts by parameter fine tuning like temperature which controls the creativity and top_p which changes how many tokens we select up to a certain cumulative probability . Working with these parameters we can change the output. We started on Langchain. We learnt the classification of Models into Language Models and Embedding Models. Language Models are classified again into LLMs and Chat Models. We also classify on open source and closed source.  We saw the hands on setup for all these types of models and also a example of embedding models to show cosine similarity between documents and user query."
+  },
+  {
+    "id": "23Aug_Summary_86",
+    "date": "2025-08-23",
+    "student_name": "Prasad K",
+    "roll_number": "24PHDDI07",
+    "summary": "In prompting, tmperature and top_p can help in obtaining creative outputs from prompts.temperature=0 gives same output always. models can be broadly classified into Language and Embedding models.Language is used for content generation where as Embedding models are used for semmantic search.LLM can further be classified into LLM and Chat models.LLM trained on all data.Chat models are trained on dialog datasets"
+  },
+  {
+    "id": "23Aug_Summary_87",
+    "date": "2025-08-23",
+    "student_name": "Madhan S",
+    "roll_number": "22BDS036",
+    "summary": "In today's class we learnt about the effect of temperature and top p parameters on the output generation. Later we learnt about the types of AI models which includes Embedding model, Chat models and LLMs. Later we did hands on Langchain by implementing chat models, embedding models and LLMs. Lastly we learnt about document similarity where we used cosine similarity to find the most similar documents to the query."
+  },
+  {
+    "id": "23Aug_Summary_88",
+    "date": "2025-08-23",
+    "student_name": "Rahul Soni",
+    "roll_number": "23bcs104",
+    "summary": "In today\u2019s class, we learned how the outputs of Large Language Models (LLMs) can be controlled by adjusting parameters such as prompt design, temperature, and top-p (nucleus sampling), which influence the creativity and diversity of responses. We then explored different types of models, mainly Language Models and Embedding Models, where Language Models generate human-like text and understand context, while Embedding Models convert words, sentences, or images into numerical vectors to capture semantic meaning. Language Models are further categorized into LLMs, which are trained on large text datasets for tasks like next-sentence prediction and text generation, and Chat Models, which are instruction-tuned using conversational datasets. We also discussed another classification of models into open-source and closed-source, and concluded with a hands-on session using LangChain."
+  },
+  {
+    "id": "23Aug_Summary_89",
+    "date": "2025-08-23",
+    "student_name": "Pranay Ch",
+    "roll_number": "22bcs088",
+    "summary": "The session covered different types of AI models. Models are broadly divided into language models and embedding models. Language models split further into LLMs (like GPT-3, LLaMA) for text completion and knowledge tasks, and chat models(like GPT-4, Claude, Gemini) designed for dialogue, reasoning, and multi-turn interactions. Embedding models support semantic search, RAG, and clustering. The discussion also compared open-source vs. closed-source approaches, highlighted LLMs vs. chat models in terms of purpose, training, context, and roles, and included a LangChain setup demo with examples such as GPT-3.5-turbo-instruct, ChatOpenAI, Claude-Sonnet, and Gemini-1.5 Pro."
+  },
+  {
+    "id": "23Aug_Summary_90",
+    "date": "2025-08-23",
+    "student_name": "N Sai Kiran",
+    "roll_number": "CS22B1037",
+    "summary": "In this session, we learned how to select and deploy various AI models, including foundational, fine-tuned, and universal types. We explored how to load text generation models using APIs and control their behavior with parameters like temperature and top_p to balance creativity and coherence. The class introduced LangChain for building intelligent applications and covered its basic setup. We discussed different model types\u2014language models for generation and embedding models for semantic search\u2014and compared open-source and closed-source options. Advanced reasoning strategies like ensemble voting and tree-of-thought were explained for multi-model collaboration. Prompt engineering techniques were also covered to guide and constrain outputs, laying the groundwork for reliable and agentic AI systems."
+  },
+  {
+    "id": "23Aug_Summary_91",
+    "date": "2025-08-23",
+    "student_name": "Satyajeet Das",
+    "roll_number": "CS23B1063",
+    "summary": "In today\u2019s class, we studied different types of AI models and their applications. Sir explained that foundation models are versatile and can be fine-tuned into task-specific models. The output of text generation models is influenced by parameters such as temperature (which adds creativity) and top_p (which selects tokens based on cumulative probability), both working together to shape responses. We also explored how LLMs predict the next word, while chat models are fine-tuned on dialogue datasets. Additionally, we learned about embedding models, which convert queries into vectors for semantic search. Finally, Sir demonstrated practical examples of running these models using LangChain."
+  },
+  {
+    "id": "23Aug_Summary_92",
+    "date": "2025-08-23",
+    "student_name": "Aryan Pratik",
+    "roll_number": "CS22B1010",
+    "summary": "In today\u2019s class, we learned about model selection from a wide range of models and the idea of foundational models, which are trained for specific tasks. The steps to load a text generation model were explained. We also studied how to control model output using temperature and top_p. A higher temperature increases creativity by allowing even low-probability words, while top_p controls how many tokens are considered. We then discussed LangChain models and different AI model types such as LLMs, chat models, and embedding models. The class also compared open-source vs. closed-source models and ended with a basic LangChain tutorial"
+  },
+  {
+    "id": "23Aug_Summary_93",
+    "date": "2025-08-23",
+    "student_name": "SATHYA MEENAN",
+    "roll_number": "Cs22B1031",
+    "summary": "Today's class covers the process of selecting and working with a large language model (LLM) for text generation. It includes choosing an appropriate model based on the task, loading the model step by step (often using libraries like Hugging Face Transformers), and managing model output through parameters like temperature, top-k, and top-p sampling. The focus is on understanding how to generate coherent and relevant text while maintaining control over creativity, randomness, and output length, ensuring the model's responses align with user intent."
+  },
+  {
+    "id": "23Aug_Summary_94",
+    "date": "2025-08-23",
+    "student_name": "Amrita Kadam",
+    "roll_number": "CS23B1006",
+    "summary": "We learnt about some complex prompting in today's class and also effect of temperature on the text generation by the LLM, in low temperature it uses the most likely tokens and provides us with the most  deterministic output and in the higher temperature it will use the less probable tokens and provides is with the most creative responses.  We also went through sone Lang chain models, LLM, Chat models and embedding models that are open sourced like hugging face or Open Router and some closed models like open AI etc. We saw how to setup the Lang chain in python using the VSC IDE."
+  },
+  {
+    "id": "23Aug_Summary_95",
+    "date": "2025-08-23",
+    "student_name": "Anuja Gupta",
+    "roll_number": "CS23B1008",
+    "summary": "Language models predict the next word in text using large datasets. They can be foundation models, which handle a wide range of tasks, or fine-tuned models for specific uses. Models can be open-source or closed-source. Outputs depend on parameters like temperature and top-p where high temperature gives creative responses, low gives accurate ones, and top-p controls token selection. Loading a text generation model follows steps: import libraries, load the model, load tokenizer, create pipeline, and apply prompt. Models can be divided into two parts:- language models working on next token generation and embedding models working on semantic search. Language models can also be divided into LLM'S and Chat models."
+  },
+  {
+    "id": "23Aug_Summary_96",
+    "date": "2025-08-23",
+    "student_name": "Deepthi",
+    "roll_number": "Cs22b1027",
+    "summary": "In today\u2019s class I understood how AI generates text and how we can control the style of answers. We explored the role of temperature and top-p in making responses either more creative or more precise. I also learned about choosing suitable models, starting with lightweight ones like Phi-3 mini. The session highlighted the difference between LLMs and chat models, including what they take in, what they produce, and where they are useful. We also got an overview of LangChain and how it links models with embeddings."
+  },
+  {
+    "id": "23Aug_Summary_97",
+    "date": "2025-08-23",
+    "student_name": "A.M.D.Pradeep",
+    "roll_number": "Cs22b1016 ",
+    "summary": "Discussed about the types of LLMs , setting up the environment, requirements in vs code by performing some commands. Also performed a demonstration of running a gpt model and embedded model while using a api 'dotenvi'. Also calculated the similarity score for both models"
+  },
+  {
+    "id": "23Aug_Summary_98",
+    "date": "2025-08-23",
+    "student_name": "S Nomtha Prakash",
+    "roll_number": "22bcs103",
+    "summary": "Learned about LLM models and its types. Several factors exist in choosing the perfect foundational model for your work, that includes the parameter numbers which also controls the model\u2019s output. Other parameters that exists are temperature\u2014controls randomness and top-p\u2014restricts choices of tokens to top probable masses. Models are divided into two\u2014language models that consists of LLMs and Chat Models, and Embedding models where the sentences are converted into vectors. LLMs are trained on massive text data while Chat Models are trained with dialogue dataset + human alignment, thus being used more frequently than LLM. The models exists in open source such as HuggingFace, LLaMa, Mistral etc, while some exists in closed source such as, OpenAI, Google where one has to pay."
+  },
+  {
+    "id": "23Aug_Summary_99",
+    "date": "2025-08-23",
+    "student_name": "Omkar Lakhute",
+    "roll_number": "22bcs078",
+    "summary": "LLM model types and their uses Foundation Model - universal model task specific models - fine tuned variants how to choose the right model? How to Load the model ? - packages: pytorch, huggingface, load tokenizer, create pipeline, prompt Controlling model output: temperature, top p parameter temperature - control randomness or creativity low temperature - deterministic output high temperature - more diverse and creative responses top p - considers token based on cumulative probability low p - very few tokens considered high p - almost all tokens considered LangChain Models : models : language models , embedding models, LLMs, Chat Models types of ai models language models, embedding models, open source , closed source LLM vs Chat Models chat models: history, role based : instruction tuned setting, Langchain setup : folder, virtual env, activate venv, requirements.txt file API keys: openAI and hugging face embedding models, chat models code hugging face embeddings for Document Similarity : cosine similarity"
+  },
+  {
+    "id": "23Aug_Summary_100",
+    "date": "2025-08-23",
+    "student_name": "B.Aravind",
+    "roll_number": "CS22B1009",
+    "summary": "In this class I  learned about LLM  usage for text generation. This covered choosing an appropriate text generation model, loading it step-by-step, and controlling its output using parameters. I also explored the basic setup for long-chain applications, discussing how to link multiple model calls for more complex tasks and demonstrated some practical examples using LLM demos and relevant code to understand ."
+  },
+  {
+    "id": "23Aug_Summary_101",
+    "date": "2025-08-23",
+    "student_name": "P Dinesh karthik",
+    "roll_number": "22bcs085",
+    "summary": "LLM models and its types.Controlling model output using techniques like temperature where low temp means picks most likely token and high temp means allows less probable token and when t = 0 we get same output everytime when t is higher distribution flattens.another technique is top p nucleus sampling,where low p means very few tokens are considered and high p means almost all tokens considered.Langchain models where two types which are language models and embedding models and language models further divides into LLMs and Chat Models.we also can classify them as open source or closed source.Model types and their input or output.LLMs vs chat models.Langchain setup demo.firstly chat models,generated api key,import the openai or hugging face library,load model type,invoke the model and send input.print the output.unlike others hugging face is loaded as endpoints and also as a pipeline containing temp or maxtoken parameter.lastly we saw embedding mods,vector size can be set,also from given docs,query can extract info from docs and reply.calculated similarity score given a set of docs and for a query"
+  },
+  {
+    "id": "23Aug_Summary_102",
+    "date": "2025-08-23",
+    "student_name": "Talla Vishnu Kranth Reddy",
+    "roll_number": "cs22b1058",
+    "summary": "I learned about key concepts in AI, including different types of AI models and how to control their output. The class covered the distinctions between LLMs (Large Language Models) and Chat Models, highlighting their different purposes, training data, and use cases. I also learned about Embedding Models, which create vector representations of text for tasks like semantic search. Furthermore, the class explained Open-Source vs. Closed-Source models and two crucial parameters for text generation: Temperature and Top-p (Nucleus Sampling). Temperature controls the randomness, while Top-p selects tokens based on cumulative probability, both influencing the creativity and diversity of the model's output.We went over LangChain, OpenAI, chat, and embedding models, and we also looked at how to use them in VS Code and the differences between open-source and closed-source models."
+  },
+  {
+    "id": "23Aug_Summary_103",
+    "date": "2025-08-23",
+    "student_name": "Buddiga Abhishek",
+    "roll_number": "AD23B1012",
+    "summary": "We learned that LLMs are the first level, mainly trained for next-word prediction, while Chat Models are the second level, fine-tuned for dialogue and reasoning. Embedding Models differ, producing vector representations for tasks like semantic search, similarity, and now widely used in RAG (earlier for document similarity with cosine similarity). We explored LangChain setup, working with both open-source and closed-source models (though closed ones are not free). For demonstration, we tried closed-source APIs, but due to server errors, we installed and used TinyLlama (1.3B parameters) locally."
+  },
+  {
+    "id": "23Aug_Summary_104",
+    "date": "2025-08-23",
+    "student_name": "Shreya Sanjay Khaire ",
+    "roll_number": "Cs22b1052 ",
+    "summary": "The objectives of the task, the volume of data, and the performance requirements all influence the choice of text-based model.  Randomness is controlled by temperature; lower levels provide accurate answers, while higher values produce varied but less concentrated outputs.  Top-p (nucleus sampling), which strikes a balance between coherence and innovation, restricts options to the most likely tokens.  For complex tasks, LangChain models combine LLMs with memory, tools, and workflows.  LLMs can be classified as base, instruction-tuned, or fine-tuned domain-specific models.  By transforming text into dense numerical vectors, embedding models make it possible to do similarity comparisons, clustering, and semantic search.  When combined, these strategies guarantee that LLMs are deployed across reasoning, generating, and retrieval applications in an efficient manner."
+  },
+  {
+    "id": "23Aug_Summary_105",
+    "date": "2025-08-23",
+    "student_name": "Kota Vijay Narasimha Gowd ",
+    "roll_number": "CS23B1035 ",
+    "summary": "Today in class, I learned about different text generation models and how to set them up in practice. I explored how to use PyTorch and Hugging Face by importing libraries, loading the model and tokenizer, building pipelines, applying prompt templates, and generating text. We discussed the differences between LLMs and chat models in terms of purpose, training data, memory, and role awareness, as well as how to pick suitable models, starting with foundation models like Phi-3-mini. I also learned how temperature affects text generation, where lower values give more precise outputs and higher ones encourage creativity. Lastly, I understood the basics of LangChain, its types of models (LLMs, chat, and embedding), and how it helps in building AI-powered applications."
+  },
+  {
+    "id": "23Aug_Summary_106",
+    "date": "2025-08-23",
+    "student_name": "O. Vinay Reddy",
+    "roll_number": "AD23B1039",
+    "summary": "In today's class I learn how to control LLM output better. One method is constrained token selection where model can only choose from fixed words like positive, neutral, negative. This make answers more safe and predictable. Then we study temperature, which control randomness: low temperature give same common result, high temperature give more creative answers. Also we saw parameters like top-p that limit token choices to most possible ones. I also learn how to use diff chat models and some embedded models from class. Finally, I understand how to choose and load text generation model step by step."
+  },
+  {
+    "id": "23Aug_Summary_107",
+    "date": "2025-08-23",
+    "student_name": "Wafa thamanna Nakhuda",
+    "roll_number": "25phdda04",
+    "summary": "Types of LLMs:\n\nText Models : Work with text only (e.g., GPT)\n\nVector Models :Convert text into vectors for search and similarity (e.g., Sentence-BERT)\n\nMultimodal Models : Handle text + images (sometimes audio/video) (e.g., GPT-4, Gemini,  Claude)\n\nInstruction-tuned Models :Follow human instructions better (e.g., ChatGPT, Claude)\n\nUses of LLMs:\n\nWriting and summarizing text\nTranslation and Q&A\nSearch, recommendations, and chatbots\nEducation, healthcare, law, and finance"
+  },
+  {
+    "id": "23Aug_Summary_108",
+    "date": "2025-08-23",
+    "student_name": "Harshit Gupta ",
+    "roll_number": "22bec018",
+    "summary": "Large Language Models (LLMs) are categorized into foundation models (universal, versatile) and task-specific models (fine-tuned for domains). Choosing the right model depends on task complexity, resources, and accuracy needs. Models load via PyTorch or HuggingFace: load tokenizer, create a pipeline, then prompt. Output control uses parameters: temperature (low = deterministic, high = creative) and top-p (low = focused, high = broad). LangChain supports language, embedding, and chat models (open/closed source). Chat models are instruction-tuned with conversation history. For embeddings and similarity tasks, HuggingFace provides embeddings with cosine similarity. LangChain setup: folder, venv, requirements.txt, and API keys for OpenAI/HF."
+  },
+  {
+    "id": "23Aug_Summary_109",
+    "date": "2025-08-23",
+    "student_name": "M.Tarun Reddy",
+    "roll_number": "ad23b1030",
+    "summary": "Performance requirements, data size, and task goals all influence the choice of text-based model.  Temperature regulates randomness; lower values provide accurate answers, while higher values produce varied but less concentrated outputs.  By restricting options to the most likely tokens, top-p (nucleus sampling) strikes a balance between originality and coherence.  LLMs are integrated with memory, tools, and workflows for intricate tasks in LangChain models.  LLMs come in three different varieties: base, instruction-tuned, and fine-tuned domain-specific models.  In order to facilitate semantic search, grouping, and similarity comparisons, embedding models transform text into dense numerical vectors.  When combined, these methods guarantee the successful implementation of LLMs in retrieval, creation, and reasoning applications."
+  },
+  {
+    "id": "23Aug_Summary_110",
+    "date": "2025-08-23",
+    "student_name": "Aryan Anilkumar Talikoti ",
+    "roll_number": "23bcs018",
+    "summary": "I'm getting a solid handle on controlling model outputs. I've learned temperature adjusts randomness; low values yield deterministic text, while high values encourage creativity. With top-p sampling, I can control the token pool by only considering tokens that fall within a certain cumulative probability. This provides a fine-tuned balance.\n\u200bI've also explored LangChain's structure, dividing models into Language Models (like LLMs and Chat Models) and Embedding Models. This clarified the crucial distinction between open-source models, which are publicly available and free, versus closed-source ones that require paid API keys for access."
+  },
+  {
+    "id": "23Aug_Summary_111",
+    "date": "2025-08-23",
+    "student_name": "Ranjana Rajput",
+    "roll_number": "25phddi01",
+    "summary": "The lecture introduce key concepts in AI model usage and setup. First, LangChain Setup is explained, detailing steps like creating a project folder, using VS Code, setting up a virtual environment, activating it, installing dependencies, and verifying installation. Next, the effect of Top-p (nucleus sampling) is described, showing how low values make outputs focused but less creative, while high values generate diverse and creative outputs, especially when combined with temperature. Finally, a comparison of LLMs vs. Chat Models highlights differences in purpose, training data, memory, role awareness, and use cases, with examples like GPT-3, LLaMA, GPT-4, and ChatGPT."
+  },
+  {
+    "id": "23Aug_Summary_112",
+    "date": "2025-08-23",
+    "student_name": "Kaustubh Deshmukh",
+    "roll_number": "AD23B1023",
+    "summary": "Types of llm: foundational models trained on large amt. of data and capable of a range of tasks; finetuning of these foundation models custamizes them for specific tasks. In practicals we used a text generation model and learned to control outputs with keys parameters: temperature and Top_p \u2014 temperature controls randomness (low picks most probable tokens, high allows diverse tokens) while Top_p uses cumulative token probability. We explored LLMs vs Chat Models and Embedding Models for semantic search and similarity. Using Hugging Face with Langchain, we ran generation via API/local and used embeddings with cosine similarity for document search."
+  },
+  {
+    "id": "23Aug_Summary_113",
+    "date": "2025-08-23",
+    "student_name": "M Karthik",
+    "roll_number": "cs22b1035",
+    "summary": "In class, I explored important concepts in LLM's, especially the different kinds of AI models and how their outputs can be managed. I learned the difference between Large Language Models (LLMs) and Chat Models, including how they\u2019re trained, their intended use cases, and what sets them apart. We also covered Embedding Models, which turn text into numerical vectors that can be applied in tasks like semantic search. Another big topic was the contrast between Open-Source and Closed-Source models, along with the parameters that influence text generation. Specifically, I studied how Temperature adjusts randomness in responses and how Top-p (Nucleus Sampling) limits choices to the most likely tokens, both affecting the balance between creativity and control. On the practical side, we worked with LangChain, OpenAI\u2019s models (chat and embeddings), and practiced using them in VS Code. We also compared the strengths and limitations of open-source versus closed-source systems."
+  },
+  {
+    "id": "23Aug_Summary_114",
+    "date": "2025-08-23",
+    "student_name": "NALLA S VEERA VENKATA SATYANARAYANA MURTHY",
+    "roll_number": "AD23B1034",
+    "summary": "In today\u2019s class, I understood about choosing text generation models and their types. We saw that there are foundation models and many fine-tuned versions. LLMs are mainly for text completion, while chat models are for conversation and reasoning. We also learned about embedding models for search and similarity. Before generating text, we covered T-pop, which stands for Tokenization, Pipeline, and Prompt these steps help break down text, connect the model, and guide the response properly. The temperature concept was clear  low temperature gives fixed, accurate answers, and high temperature brings creativity and variety. Finally, we discussed LangChain setup for using these models."
+  },
+  {
+    "id": "23Aug_Summary_115",
+    "date": "2025-08-23",
+    "student_name": "Indi Jayashree M",
+    "roll_number": "24PHDDI13",
+    "summary": "The session covered advanced prompt engineering techniques, differentiating between instruction prompts, chain of thought prompting, and output validation methods for large language models (LLMs). It also included an introduction to various model types\u2014LLMs, chat models, and embedding models\u2014explaining their characteristics, open-source vs closed-source distinctions, and practical hands-on demonstrations with LangChain, Hugging Face, and OpenAI APIs. Additionally, the instructor addressed model output control using parameters like temperature and top-p, model selection considerations, and applications of embedding models for semantic search and retrieval."
+  },
+  {
+    "id": "23Aug_Summary_116",
+    "date": "2025-08-23",
+    "student_name": "Swarup G L",
+    "roll_number": "AD23B1053",
+    "summary": "Learned on\n1. Effects of temperature for desired output: \nat low temperature->picks most likely token(same output every time).\nat High temperature->Allows less probable tokens(probability distribution flattened, increases variation)\n2. Effect of top-p:\nLow p(e.g.. 0.1)->very few token considered\nHigh p(e.g.. 1.0)->almost all token considered.\n3. Langchain Models: language models->LLMs, chat models\nEmbedding Models\n4. Difference between open source and closed source\n5. Difference between LLMs and Chat Models\n6. Hands on programming part of(open source, downloadable and closed source) LLMS, Chat models and Embedded Models.\nThank You...."
+  },
+  {
+    "id": "23Aug_Summary_117",
+    "date": "2025-08-23",
+    "student_name": "Kunal Kumar Shaw",
+    "roll_number": "CS23B1039",
+    "summary": "Today's class was a hands-on LLM demo in VS Code. We saw how to load foundation models and their fine-tuned versions from Hugging Face by importing libraries, loading the model and tokenizer, and creating a pipeline. We learned how to control the output using temperature for more randomness and top_p for cumulative probability. The demo covered using LangChain to work with different models, like embedding models, and even included code for creating embeddings and checking for cosine similarity. It was a great practical session."
+  },
+  {
+    "id": "23Aug_Summary_118",
+    "date": "2025-08-23",
+    "student_name": "BC JASWANTH REDDY ",
+    "roll_number": "CS22B1022 ",
+    "summary": "Prompt engineering is the iterative process of designing effective cues to guide Large Language Models (LLMs). It's essential for generating intended responses, assessing outputs, and implementing safety measures. The success of a prompt depends on the specific context and objective, requiring continuous experimentation and refinement.\nFrameworks like LangChain aid in developing AI applications by categorizing models into two main types. Language Models (including LLMs and Chat Models) are used for text generation and conversation. In contrast, Embedding Models convert text into numerical representations for tasks like semantic search. This structured approach, combining skillful prompting with specialized models, is foundational for building powerful AI tools."
+  },
+  {
+    "id": "23Aug_Summary_119",
+    "date": "2025-08-23",
+    "student_name": "T. Nabiketh",
+    "roll_number": "AD23B1055",
+    "summary": "Today\u2019s Agentic AI lecture explored how to choose and control text generation models. We started with foundation models such as Phi-3-mini, LLaMA, and Falcon, emphasizing the value of beginning small before scaling. The session then moved to loading models, tokenizers, and creating pipelines for text generation. We examined parameters like temperature and top-p sampling, which shape creativity and determinism. Later, we compared LLMs, chat models, and embedding models, focusing on their inputs, outputs, and use cases. We also discussed open-source vs closed-source options. The lecture concluded with a LangChain setup and practical testing using ChatOpenAI and HuggingFace Embeddings."
+  },
+  {
+    "id": "23Aug_Summary_120",
+    "date": "2025-08-23",
+    "student_name": "Narendra ",
+    "roll_number": "Cs22b1059 ",
+    "summary": "Today name:LLM model  types and uses: encoder-only (e.g., BERT) for classification/search, decoder-only (e.g., GPT) for generation, encoder\u2013decoder (e.g., T5). Choosing a text generation model depends on task fit, accuracy, cost, latency, context length, tool use, and privacy needs. Loading steps: install SDK, configure API key, pick model, initialize client, send prompt, parse response, add error handling. Model output control uses temperature, top-p, max tokens, stop sequences, roles, functions, and safety filters. LangChain setup: install package, set environment keys, wrap model (ChatOpenAI, etc.), define prompts, build chains with memory/tools, and run with callbacks."
+  },
+  {
+    "id": "23Aug_Summary_121",
+    "date": "2025-08-23",
+    "student_name": "G SAI CHARAN REDDY",
+    "roll_number": "CS23B1023",
+    "summary": "In today\u2019s Agentic AI class, we started by revisiting prompt engineering from the last session. Then, you explained different types of models: LLMs for text completion and knowledge recall, chat models for conversations and reasoning, and embedding models for tasks like semantic search, clustering, and finding similarities. I learned how to choose models, load them using libraries and tokenizers, create pipelines, and apply prompts. You also showed how parameters like temperature and top-p affect creativity and determinism in outputs. We discussed open-source models like Hugging Face versus closed-source models using the OpenAI API key. Finally, we explored LangChain and practiced using embeddings and Chat OpenAI for real tasks."
+  },
+  {
+    "id": "23Aug_Summary_122",
+    "date": "2025-08-23",
+    "student_name": "Pratyush Kumar ",
+    "roll_number": "23bcs099",
+    "summary": "In today\u2019s class, we explored how the behavior of Large Language Models (LLMs) can be fine-tuned by adjusting parameters like prompt design, temperature, and top-p (nucleus sampling), which directly affect the creativity and variability of their outputs. We then delved into two major categories of models: Language Models and Embedding Models. Language Models are designed to generate coherent, human-like text and grasp contextual meaning, while Embedding Models transform text or images into numerical vectors that capture semantic relationships.\n\nWe further broke down Language Models into two subtypes: LLMs, which are trained on extensive text corpora for tasks such as text generation and next-sentence prediction, and Chat Models, which are instruction-tuned using conversational datasets to better handle dialogue. Additionally, we examined the distinction between open-source and closed-source models. The session wrapped up with a practical exercise using LangChain, giving us hands-on experience with integrating these models into real-world applications."
+  },
+  {
+    "id": "23Aug_Summary_123",
+    "date": "2025-08-23",
+    "student_name": "Shruthi BS",
+    "roll_number": "24MTREC01",
+    "summary": "Different types of models like foundation models and task specific models .llama.falcon,mistral,llama2 are examples of foundational models. The model output is controlled by temperature and top p nucleus sampling.Higher temperature gives more diverse outputs,lower temperatures gives most likely output.Demo of loading different types of opensource and closed source models was shown. Lang chain models have embedding models and large language models.LLM have been trained for prediction of next word.THere are 2 types of language models,LLM and chat  models.Chat models are finetuned on dialogue /conversational datasets.Hugging face ,llama are open source models,whereas anthropic,open ai are closed source models.Langchain demo for calling various model API was shown."
+  }
+]
